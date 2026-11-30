@@ -5,8 +5,24 @@
   "official_site": "https://newsletter.pragmaticengineer.com/",
   "archive_url": "https://newsletter.pragmaticengineer.com/archive",
   "parsed_issues": {
-    "count": 60,
+    "count": 62,
     "issues": [
+      {
+        "id": "pe-2026-11-8bc07d",
+        "date": "2026-11-25",
+        "date_str": "25 November 2026",
+        "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+        "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+        "quotes": []
+      },
+      {
+        "id": "pe-2026-11-e1da16",
+        "date": "2026-11-24",
+        "date_str": "24 November 2026",
+        "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+        "quotes": []
+      },
       {
         "id": "pe-2026-11-04da22",
         "date": "2026-11-19",
@@ -488,8 +504,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "pe-2026-11-04da22",
-    "last_parsed_date": "2026-11-19"
+    "last_parsed_issue": "pe-2026-11-8bc07d",
+    "last_parsed_date": "2026-11-25"
   },
   "default_header": "### Gergely Orosz's The Pragmatic Engineer",
   "short_name": "Pragmatic Eng.",

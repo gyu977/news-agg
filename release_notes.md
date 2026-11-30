@@ -1,3 +1,42 @@
+# News Digest — Edition 2026.11.30
+
+
+### 🌟 Access the Dashboard
+* **[Open Live Web Dashboard](https://gyu977.github.io/news-agg/)**
+
+---
+
+### 🎣 What's New: Fresh weekly catch
+
+We refreshed our sources for the November 30 edition—including *Dear Architects #318*, *Token by Token #33*, *Andriy Burkov AI #353*, *InfoQ Architecture #112 (November 2026)*, *The Pragmatic Engineer*, *Simon Willison's Weblog*, and *InfoQ Java*—and pulled together grounded reads on AI software factories, MCP tool gateways and agent context/memory architecture, weight-space programming, and low-latency distributed systems:
+
+- **[How Anthropic builds software in 2026 with Katelyn Lesse](https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in)** — with Katelyn Lesse *(The Pragmatic Engineer)* & **[12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](https://youtu.be/-NFMsM2y0Vk)** *(Dear Architects #318)*
+  > Katelyn Lesse explains how Anthropic rewrote Claude's API in Rust and how AI agents are changing internal engineering, paired with Dex Horthy breaking down Slop Code Bench (where top models score around 16% evolving a codebase over time) and 12 engineering rules for keeping agent-driven software factories maintainable.
+- **[Code Mode: give agents an entire API in 1,000 tokens](https://blog.cloudflare.com/code-mode-mcp/)** *(Token by Token #33)* & **[Uber Builds MCP Gateway to Govern Access to Over Eight Hundred Servers and Over Five Thousand AI Agent Tools](https://www.infoq.com/news/2026/11/uber-mcp-gateway-ai-agents/)** *(InfoQ Architecture #112)*
+  > Two contrasting approaches to scaling agent tool access: Cloudflare shrinks its entire API behind two `search()` and `execute()` MCP tools using just 1,000 tokens, while Uber standardizes discovery, protocol translation, authorization, and execution across 800+ MCP servers and 5,000+ internal tools.
+- **[Systemic Approach to Memory, Knowledge, and Context in Agentic AI Architectures](https://www.infoq.com/articles/agentic-ai-context-memory-knowledge/)** — Adi Polak *(InfoQ Architecture #112)* & **[Stop Reading Your New Codebase. Start Exploring It](https://www.wix.engineering/post/stop-reading-your-new-codebase-start-exploring-it)** *(Token by Token #33)*
+  > Adi Polak argues that agentic AI's central architectural challenge is organizing context—separating the model from a context engine with a four-stage lifecycle (selection, injection, compression, expiration, and refresh) across working, short-term, and long-term memory—paired with Wix Engineering's guide to exploring complex, high-stakes areas of a new codebase.
+- **[How Uber Evals 1 Million Agent Skill Invocations a Month](https://www.uber.com/gb/en/blog/optimizing-ubers-agent-skills/)** *(Dear Architects #318)* & **[Engineering Around Non-Determinism](https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/)** *(Token by Token #33 · Spotlight)*
+  > How Uber evaluates reusable Markdown-defined agent skills across a million monthly invocations, alongside a spotlight case study on building dependable, grounded agentic systems for sensitive, deadline-bound financial intelligence reporting.
+- **[Add runtime controls to AI agents with NVIDIA OpenShell](https://developer.nvidia.com/blog/add-runtime-controls-to-ai-agents-with-nvidia-openshell/)** *(Burkov AI #353)* & **[How many AI agents could run on the AI chips shipped through 2027?](https://epoch.ai/publications/estimating-the-agent-population)** *(Burkov AI #353)*
+  > NVIDIA introduces OpenShell for enforcing runtime guardrails around autonomous agents, paired with Epoch AI's capacity estimate of how many concurrent AI agents global chip shipments could sustain through 2027.
+- **[Looped Weight-Space Programming: transformer weights written directly](https://mbzuai-oryx.github.io/LoopedWSP/)** *(Burkov AI #353)* & **[Can a linear program do weight-space programming?](https://nathan.rs/posts/weight-space-lp/)** *(Burkov AI #353)*
+  > Two fresh explorations of weight-space programming—directly writing transformer weights via looped architectures, and testing whether a linear program can synthesize weights directly.
+- **[Faster retrieval for better, more efficient RAG](https://machinelearning.apple.com/research/faster-retrieval)** — Apple *(Burkov AI #353)* & **[Best practices guide for customizing Gemini models via reinforcement learning](https://cloud.google.com/blog/topics/developers-practitioners/best-practices-guide-for-customizing-gemini-models)** — Google *(Burkov AI #353)*
+  > Apple Machine Learning Research details faster retrieval techniques for leaner RAG pipelines, paired with Google's guide to tailoring Gemini models with reinforcement learning.
+- **[From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems](https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/)** — Saranya Vedagiri *(Dear Architects #318)* & **[JEP 545 Moves ZGC Memory Preparation off the Startup Path in JDK 28](https://www.infoq.com/news/2026/11/jep-545-jdk-28/)** — A N M Bazlur Rahman *(InfoQ Java)*
+  > Saranya Vedagiri shares eBay lessons on hop-by-hop latency budgets and async fan-out tradeoffs for sub-100ms distributed APIs, alongside JDK 28's JEP 545 offloading ZGC heap memory preparation to concurrent worker threads for faster startup and warmup.
+- **[Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)** — Werner Vogels *(Dear Architects #318 · Spotlight)* & **[Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)** — Simon Willison *(Simon Willison's Weblog)*
+  > Big-picture reflections looking into 2027 alongside Simon Willison's retrospective on three key LLM inflection points over the past twelve months (plus Mark Richards, Neal Ford, and Raju Gandhi's *[Software Architecture Patterns, Antipatterns, and Pitfalls](https://link.amazon/B0ePpH0nH)* in *Dear Architects #318*).
+
+---
+
+### 🛠️ Net & Tackle Maintenance
+
+- **MailerLite `SPONSORED` Card Filtering & Tracking Cleanup**: Added `_is_sponsored_block()` to `MailerLiteScraper` (with regression coverage in `tests/test_sponsor_detection.py`) to filter newsletter ads carrying `SPONSORED` card labels without false-positiving on editorial talk blurbs, and added `uclick_id` and `sc` to `BaseScraper.TRACKING_PARAMS`.
+
+---
+
 # News Digest — Edition 2026.11.22
 
 

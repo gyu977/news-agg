@@ -1,5 +1,31 @@
 [
   {
+    "id": "others-2026-11-08353d",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "November 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-11-25",
+    "date_str": "25 November 2026",
+    "title": "The Personal Software Platform: Making User-Owned Applications Safe",
+    "link": "https://medium.com/@springrod/the-personal-software-platform-making-user-owned-applications-safe-9f79b88a1e6a",
+    "author": "Rod Johnson",
+    "description": "Spring Framework creator and Embabel founder Rod Johnson argues that organizations cannot stop non-engineers from vibe-coding their own tools and proposes decoupling disposable AI-generated UI layers from a governed shared context layer owning security, permissions, semantics, and access to systems of record.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str"
+    ],
+    "metadata": {}
+  },
+  {
     "id": "others-2026-11-0b6a79",
     "newsletter": "Editor's Radar",
     "issue_number": null,

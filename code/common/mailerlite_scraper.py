@@ -9,6 +9,7 @@ from html.parser import HTMLParser
 from typing import Any, Dict, List, Optional, Tuple
 
 from common.base_scraper import BaseScraper
+from common.constants import SPONSOR_WHITELIST_TERMS
 from common.models import Article, ParsedIssueInfo, Quote
 
 
@@ -366,6 +367,8 @@ class MailerLiteScraper(BaseScraper):
                 flags=re.IGNORECASE,
             ).strip()
             parent = header.find_parent("table") or header.find_parent("div")
+            if self._is_sponsored_block(header, parent, clean_link, title):
+                continue
             description = ""
             author = None
             if parent:
@@ -415,6 +418,26 @@ class MailerLiteScraper(BaseScraper):
             ))
             seen_links.add(clean_link)
         return articles
+
+    def _is_sponsored_block(self, header, parent, clean_link: str, title: str) -> bool:
+        """Detect explicit SPONSORED badges inside or immediately before a MailerLite card."""
+        haystack = f"{clean_link} {title}".lower()
+        if any(term.lower() in haystack for term in SPONSOR_WHITELIST_TERMS):
+            return False
+
+        sponsor_labels = {"sponsored", "sponsor", "advertisement"}
+        prev_text = header.find_previous(string=lambda s: s and s.strip())
+        if prev_text and prev_text.strip().lower() in sponsor_labels:
+            return True
+
+        if parent:
+            parent_text = parent.get_text(" ", strip=True)
+            if re.match(r"^(?:sponsored|sponsor|advertisement)\b", parent_text, re.IGNORECASE):
+                return True
+            for tag in parent.find_all(True):
+                if tag.get_text(" ", strip=True).lower() in sponsor_labels:
+                    return True
+        return False
 
     def ingest_issue(
         self,

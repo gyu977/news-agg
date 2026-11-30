@@ -19,6 +19,10 @@ Supported formats:
 
 ## ✅ Processed Articles
 
+### Processed on 2026-11-30 15:15:
+- **Rod Johnson** - [The Personal Software Platform: Making User-Owned Applications Safe](https://medium.com/@springrod/the-personal-software-platform-making-user-owned-applications-safe-9f79b88a1e6a)
+
+
 ### Processed on 2026-11-22 16:11:
 - **Graham Dumpleton** - [AI as a lifestyle choice](https://grahamdumpleton.me/posts/2026/11/ai-as-a-lifestyle-choice/)
 

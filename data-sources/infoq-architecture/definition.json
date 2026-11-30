@@ -1,16 +1,20 @@
 {
   "source_id": "infoq-architecture",
   "name": "InfoQ Architecture",
-  "short_name": "InfoQ Architecture",
   "author": "InfoQ Editorial Team",
   "official_site": "https://www.infoq.com/software-architects-newsletter/",
   "archive_url": "https://assets.infoq.com/newsletter/architect/en/template/architect_infoq_pastIssues_desktop.html",
-  "default_header": "The Software Architects' Newsletter",
-  "description": "Curated software architecture presentations, case studies, and engineering deep dives from InfoQ.",
-  "article_id_prefix": "infoq",
   "parsed_issues": {
-    "count": 4,
+    "count": 5,
     "issues": [
+      {
+        "id": "112",
+        "date": "2026-11-27",
+        "date_str": "27 November 2026",
+        "title": "Issue #112: Designing Reusable Components",
+        "url": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/112Architects_NL_November-2026.html",
+        "quotes": []
+      },
       {
         "id": "111",
         "date": "2026-10-29",
@@ -44,14 +48,21 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "111",
-    "last_parsed_date": "2026-10-29"
+    "last_parsed_issue": "112",
+    "last_parsed_date": "2026-11-27"
   },
+  "default_header": "The Software Architects' Newsletter",
+  "short_name": "InfoQ Architecture",
   "sponsor_domains": [
     "certification.qconferences.com",
     "timescale.com"
   ],
+  "archive_retention_days": null,
   "has_archive": true,
   "static": false,
-  "refresh_enabled": true
+  "refresh_enabled": true,
+  "refresh_disabled_reason": "",
+  "selectors_spec": {},
+  "article_id_prefix": "infoq",
+  "description": "Curated software architecture presentations, case studies, and engineering deep dives from InfoQ."
 }

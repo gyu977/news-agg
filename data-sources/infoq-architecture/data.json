@@ -1,5 +1,139 @@
 [
   {
+    "id": "infoq-112-4d03a8",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 112,
+    "issue_title": "Issue #112: Designing Reusable Components",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/112Architects_NL_November-2026.html",
+    "date": "2026-11-27",
+    "date_str": "27 November 2026",
+    "title": "From Microservices to Agents: The Next Evolution of Distributed Systems",
+    "link": "https://www.infoq.com/articles/distributed-systems-microservices-agentic-ai/",
+    "author": "Mallika Rao",
+    "description": "Mallika Rao argues that agentic AI marks the next phase in the evolution of distributed systems—where systems decompose runtime decisions rather than static service boundaries—and examines failure modes such as cascading decision degradation, retry amplification, and state drift alongside patterns like decision-level tracing, bounded autonomy, and hybrid deterministic fallbacks.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": true,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {
+      "theme": "Designing Reusable Components",
+      "section": "case_study"
+    }
+  },
+  {
+    "id": "infoq-112-aaea86",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 112,
+    "issue_title": "Issue #112: Designing Reusable Components",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/112Architects_NL_November-2026.html",
+    "date": "2026-11-27",
+    "date_str": "27 November 2026",
+    "title": "Modernizing Retail at Scale: Architecting a Cloud‑to‑Edge Platform for a Global Enterprise",
+    "link": "https://www.infoq.com/presentations/tesco-enterprise-tech-transformation/",
+    "author": "Jayesh Bhayani",
+    "description": "Jayesh Bhayani discusses Tesco’s decade-long enterprise transformation from fragmented legacy systems to a unified cloud-edge platform. He explains how aligning system, talent, and process modernizations allowed Tesco to scale mission-critical retail operations to millions of customers, while sharing practical lessons on build vs. buy, cloud cost management, and preparing for agentic commerce.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "presentation",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Designing Reusable Components",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-112-c5f526",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 112,
+    "issue_title": "Issue #112: Designing Reusable Components",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/112Architects_NL_November-2026.html",
+    "date": "2026-11-27",
+    "date_str": "27 November 2026",
+    "title": "Systemic Approach to Memory, Knowledge, and Context in Agentic AI Architectures",
+    "link": "https://www.infoq.com/articles/agentic-ai-context-memory-knowledge/",
+    "author": "Adi Polak",
+    "description": "Adi Polak argues that agentic AI’s central architectural challenge is organizing context—separating the model from a context engine with a four-stage lifecycle (selection, injection, compression, expiration, and refresh) and tiered working, short-term, and long-term memory, while warning against context stuffing and stale data loops.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Designing Reusable Components",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-112-4f9293",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 112,
+    "issue_title": "Issue #112: Designing Reusable Components",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/112Architects_NL_November-2026.html",
+    "date": "2026-11-27",
+    "date_str": "27 November 2026",
+    "title": "Uber Builds MCP Gateway to Govern Access to Over Eight Hundred Servers and Over Five Thousand AI Agent Tools",
+    "link": "https://www.infoq.com/news/2026/11/uber-mcp-gateway-ai-agents/",
+    "author": null,
+    "description": "Uber built a centralized MCP Gateway supporting more than 800 MCP servers and 5,000 tools to provide a common layer for discovery, protocol translation, authorization, and execution as AI agent adoption expands across internal services.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Designing Reusable Components",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-112-07a050",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 112,
+    "issue_title": "Issue #112: Designing Reusable Components",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/112Architects_NL_November-2026.html",
+    "date": "2026-11-27",
+    "date_str": "27 November 2026",
+    "title": "How Anthropic Redesigned Source Control for AI-Driven Development",
+    "link": "https://www.infoq.com/news/2026/10/anthropic-source-control/",
+    "author": null,
+    "description": "Anthropic detailed migrating its monorepo from Git to Scion, a server-side source control system using content-addressed storage and tiered caches built for high-volume AI agent and CI workloads.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Designing Reusable Components",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-112-d6f53f",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 112,
+    "issue_title": "Issue #112: Designing Reusable Components",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/112Architects_NL_November-2026.html",
+    "date": "2026-11-27",
+    "date_str": "27 November 2026",
+    "title": "Educating an Architect: A Conversation with Luca Mezzalira",
+    "link": "https://www.infoq.com/podcasts/educating-architect-conversation-luca-mezzalira/",
+    "author": "Luca Mezzalira & Michael Stiefel",
+    "description": "In this podcast, Michael Stiefel speaks with Luca Mezzalira about software architecture as a socio-technical discipline that balances technological design with an organization’s social and managerial context, treating system friction as feedback on team and technical alignment.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "video",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Designing Reusable Components",
+      "section": "news"
+    }
+  },
+  {
     "id": "infoq-111-a14477",
     "newsletter": "InfoQ Architecture",
     "issue_number": 111,

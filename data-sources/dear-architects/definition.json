@@ -5,8 +5,21 @@
   "official_site": "https://deararchitects.xyz/",
   "archive_url": "https://www.deararchitects.xyz/archive",
   "parsed_issues": {
-    "count": 99,
+    "count": 100,
     "issues": [
+      {
+        "id": "318",
+        "date": "2026-11-28",
+        "date_str": "28 November 2026",
+        "title": "Tech predictions for 2027 - #318 Dear Architects",
+        "url": "https://preview.mailerlite.io/preview/1235400/emails/205418117071898173",
+        "quotes": [
+          {
+            "text": "Software is like entropy: It is difficult to grasp, weighs nothing, and obeys the Second Law of Thermodynamics; i.e., it always increases.",
+            "author": "Norman Augustine"
+          }
+        ]
+      },
       {
         "id": "317",
         "date": "2026-11-21",
@@ -1275,8 +1288,8 @@
         ]
       }
     ],
-    "last_parsed_issue": "317",
-    "last_parsed_date": "2026-11-21"
+    "last_parsed_issue": "318",
+    "last_parsed_date": "2026-11-28"
   },
   "default_header": "### Luca Mezzalira's Dear Architects",
   "short_name": "Dear Architects",

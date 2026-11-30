@@ -798,8 +798,10 @@ class FilterMatrixSimulationTests(unittest.TestCase):
         fut_idx = html.index('id="futureEventsToggle"')
         self.assertTrue(desc_idx < spot_idx < fut_idx, "Expected order: Descriptions -> Spotlights -> Future Events")
 
-        # Event listener wiring
+        # Event listener wiring and global empty-future auto-hide
         self.assertIn("futureEventsToggle.addEventListener('change', function()", html)
+        self.assertIn("function hasAnyFutureEvents()", html)
+        self.assertIn("futureEventsLabel.hidden = !anyFuture;", html)
 
     def test_scenario_18_description_and_switch_reload_sync(self):
         """Scenario 18: Verifies that switch controls (#descriptionToggle, #spotlightToggle,

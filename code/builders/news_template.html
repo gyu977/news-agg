@@ -3389,14 +3389,21 @@ function renderCategoryCounts(list) {
       return articles.some(article => {
         const artTime = parseArticleDate(article.date);
         if (isNaN(artTime) || artTime <= startOfToday) return false;
-        return articleMatchesSource(article, selectedSources);
+        return selectedSources ? articleMatchesSource(article, selectedSources) : true;
       });
+    }
+
+    function hasAnyFutureEvents() {
+      return hasFutureEvents(null);
     }
 
     function updateFutureEventsAvailability() {
       if (!futureEventsToggle || !futureEventsLabel) return;
+      const anyFuture = hasAnyFutureEvents();
+      futureEventsLabel.hidden = !anyFuture;
+      futureEventsLabel.style.display = anyFuture ? '' : 'none';
       const selectedSources = getSelectedFilterValues(sourceFilter);
-      const available = hasFutureEvents(selectedSources);
+      const available = anyFuture && hasFutureEvents(selectedSources);
       const wasDisabled = futureEventsToggle.disabled;
       if (!wasDisabled) {
         userFutureEventsPref = futureEventsToggle.checked;

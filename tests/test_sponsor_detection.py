@@ -119,5 +119,60 @@ class StoredDataSponsorTests(unittest.TestCase):
                                      f"{sid}/{rec['id']} has raw whitespace in {field}")
 
 
+class MailerLiteSponsorBlockTests(unittest.TestCase):
+    def test_parse_issue_html_skips_sponsored_card_labels(self):
+        try:
+            import bs4  # noqa: F401
+        except ImportError:
+            self.skipTest("beautifulsoup4 not installed in test environment")
+
+        from common.mailerlite_scraper import MailerLiteScraper
+
+        scraper = MailerLiteScraper.__new__(MailerLiteScraper)
+        scraper.newsletter_name = "Test NL"
+        scraper.article_id_prefix = "tst"
+        scraper.blocked_link_terms = ()
+        scraper.extract_article_authors = False
+        scraper.definition = None
+
+        html = """
+        <html><body>
+          <table><tr><td>
+            <p>SPONSORED</p>
+            <h2><a href="https://go.outsystems.com/outsystemsgovernance">AI Is Writing Code. Who's Governing?</a></h2>
+            <p>A platform approach to governing AI apps and agents across your teams.</p>
+          </td></tr></table>
+          <div><p>SPONSORED</p></div>
+          <table><tr><td>
+            <h2><a href="https://checkmarx.com/product/developer-assist/">Ship AI code without the security risk</a></h2>
+            <p>Checkmarx Developer Assist finds vulnerabilities inside AI coding tools.</p>
+          </td></tr></table>
+          <table><tr><td>
+            <h2><a href="https://blog.cloudflare.com/code-mode-mcp/">Code Mode: give agents an entire API</a></h2>
+            <p>An editorial deep dive into giving MCP agents compact tool surfaces.</p>
+          </td></tr></table>
+          <table><tr><td>
+            <h2><a href="https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/">From Fan-Out to Fast</a></h2>
+            <p>Presented by Saranya Vedagiri at QCon on sub-100ms distributed APIs in partnership with platform teams.</p>
+          </td></tr></table>
+        </body></html>
+        """
+        articles = scraper.parse_issue_html(
+            html,
+            issue_number=33,
+            issue_title="Test #33",
+            issue_link="https://preview.mailerlite.io/preview/1/emails/1",
+            date_iso="2026-11-25",
+            date_str="25 November 2026",
+        )
+        self.assertEqual(
+            [a.link for a in articles],
+            [
+                "https://blog.cloudflare.com/code-mode-mcp/",
+                "https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/",
+            ],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

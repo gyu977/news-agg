@@ -5,8 +5,16 @@
   "official_site": "https://www.tokenbytoken.ai/",
   "archive_url": "https://www.tokenbytoken.ai/",
   "parsed_issues": {
-    "count": 32,
+    "count": 33,
     "issues": [
+      {
+        "id": "33",
+        "date": "2026-11-25",
+        "date_str": "25 November 2026",
+        "title": "Stop reading your new codebase - #33 token by token",
+        "url": "https://preview.mailerlite.io/preview/2096144/emails/205036687975253283",
+        "quotes": []
+      },
       {
         "id": "32",
         "date": "2026-11-18",
@@ -264,8 +272,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "32",
-    "last_parsed_date": "2026-11-18"
+    "last_parsed_issue": "33",
+    "last_parsed_date": "2026-11-25"
   },
   "default_header": "### Luca Mezzalira's Token by Token",
   "short_name": "Token by Token",

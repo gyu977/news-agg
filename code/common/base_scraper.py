@@ -152,6 +152,7 @@ class BaseScraper:
         "publication_id", "post_id", "isFreemail", "audience", "r",
         # Marketing automation & affiliate / campaign tokens
         "mkt_tok", "spm", "feature", "context", "cmpid", "mbid", "cid",
+        "uclick_id", "sc",
     })
 
     # Prefixes matched case-insensitively against the start of a parameter name.

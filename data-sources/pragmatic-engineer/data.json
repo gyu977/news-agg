@@ -1,5 +1,49 @@
 [
   {
+    "id": "pe-2026-11-8bc07d",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-11-25",
+    "date_str": "25 November 2026",
+    "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+    "link": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+    "author": "with Katelyn Lesse",
+    "description": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "video",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "how-anthropic-builds-software-in"
+    }
+  },
+  {
+    "id": "pe-2026-11-e1da16",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-11-24",
+    "date_str": "24 November 2026",
+    "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
+    "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+    "author": null,
+    "description": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by software engineers and experts",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "the-pragmatic-engineer-essay-challenge"
+    }
+  },
+  {
     "id": "pe-2026-11-04da22",
     "newsletter": "The Pragmatic Engineer",
     "issue_number": null,
