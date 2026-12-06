@@ -27,9 +27,48 @@ class SubstackScraper(BaseScraper):
     log_name: str = "Substack"
     max_posts_to_fetch: int = 200
     page_limit: int = 20
+    allowed_audiences: Optional[Tuple[str, ...]] = None
+    allowed_post_types: Optional[Tuple[str, ...]] = None
+    require_own_domain: bool = False
+    extract_guest_authors: bool = True
+    enable_pulse_type: bool = True
+    default_author: Optional[str] = None
 
     def __init__(self, source_dir: str):
         super().__init__(source_dir=source_dir)
+
+    def is_allowed_audience(self, post: Dict[str, Any]) -> bool:
+        """
+        Return True when post matches allowed_audiences (or when no restriction is set).
+        """
+        if not self.allowed_audiences:
+            return True
+        raw = post.get("audience")
+        audience = raw.strip() if isinstance(raw, str) and raw.strip() else "everyone"
+        return audience in self.allowed_audiences
+
+    def is_allowed_post(self, post: Dict[str, Any]) -> bool:
+        """
+        Return True when post satisfies audience, post type, and domain filters.
+        """
+        if not self.is_allowed_audience(post):
+            return False
+
+        if self.allowed_post_types is not None:
+            post_type = post.get("type")
+            if post_type is not None and str(post_type).strip():
+                if str(post_type).strip() not in self.allowed_post_types:
+                    return False
+
+        if self.require_own_domain and self.base_url:
+            canonical_url = post.get("canonical_url")
+            if isinstance(canonical_url, str) and canonical_url.strip():
+                post_host = urllib.parse.urlparse(canonical_url.strip()).netloc.lower()
+                base_host = urllib.parse.urlparse(self.base_url).netloc.lower()
+                if post_host and base_host and post_host != base_host:
+                    return False
+
+        return True
 
     def extract_guest_author(self, title: str) -> Tuple[str, Optional[str]]:
         """
@@ -39,14 +78,14 @@ class SubstackScraper(BaseScraper):
         cleaned_title = title
 
         # Pattern 1: ", with [Guest Name]" or " - with [Guest Name]"
-        match1 = re.search(r'[,–—\-]\s*(with\s+([A-Z][A-Za-z\s\.\,\'\-]+))$', title, re.IGNORECASE)
+        match1 = re.search(r'[,–—\-]\s*((?i:with)\s+([A-Z][A-Za-z\s\.\,\'\-]+))$', title)
         if match1:
             author = match1.group(1).strip()
             cleaned_title = title[:match1.start()].strip()
             return cleaned_title, author
 
         # Pattern 2: "with [Guest Name]" at the end
-        match2 = re.search(r'\b(with\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)+))$', title, re.IGNORECASE)
+        match2 = re.search(r'\b((?i:with)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)+))$', title)
         if match2:
             author = match2.group(1).strip()
             return cleaned_title, author
@@ -57,9 +96,17 @@ class SubstackScraper(BaseScraper):
         """
         Detect content type: pulse, video (podcast/AMA), or article.
         """
-        if raw_title.lower().startswith("the pulse:") or "pulse" in raw_title.lower():
+        lowered = raw_title.lower()
+        if self.enable_pulse_type and (
+            lowered.startswith("the pulse:") or lowered.startswith("the pulse ")
+        ):
             return "pulse"
-        if post.get("podcast_url") or post.get("type") == "podcast" or "ama" in raw_title.lower():
+        if (
+            post.get("podcast_url")
+            or post.get("type") == "podcast"
+            or re.search(r"\bAMA\b", raw_title)
+            or "ask me anything" in lowered
+        ):
             return "video"
         return "article"
 
@@ -67,6 +114,9 @@ class SubstackScraper(BaseScraper):
         """
         Parses a single Substack post object from the API into an Article domain model.
         """
+        if not self.is_allowed_post(post):
+            return None
+
         raw_title = post.get("title", "").strip()
         if not raw_title:
             return None
@@ -97,7 +147,9 @@ class SubstackScraper(BaseScraper):
         subtitle = " ".join(subtitle.split()).replace('&amp;', 'and')
 
         content_type = self.detect_content_type(post, raw_title)
-        _, guest_author = self.extract_guest_author(raw_title)
+        guest_author = (
+            self.extract_guest_author(raw_title)[1] if self.extract_guest_authors else None
+        )
 
         category = self.auto_categorize(raw_title, subtitle)
         art_id = self.make_article_id(self.article_id_prefix, date_iso[:7], clean_link, raw_title)
@@ -112,7 +164,7 @@ class SubstackScraper(BaseScraper):
             date_str=date_str,
             title=raw_title,
             link=clean_link,
-            author=guest_author,
+            author=guest_author or self.default_author,
             description=subtitle,
             category=category,
             is_spotlight=False,
@@ -131,21 +183,23 @@ class SubstackScraper(BaseScraper):
         """
         print(f"[{self.log_name}] Querying Substack API for {self.newsletter_name} articles...")
         all_posts = []
-        after_cursor = None
+        cursor = None
+        seen_cursors = set()
         limit = min(self.page_limit, 20)
         existing_keys = {self._article_key(a) for a in self.articles}
 
         while True:
             api_url = f"{self.base_url.rstrip('/')}/api/v1/archive?sort=new&limit={limit}"
-            if after_cursor:
-                api_url += f"&after={urllib.parse.quote(str(after_cursor))}"
+            if cursor:
+                seen_cursors.add(cursor)
+                api_url += f"&cursor={urllib.parse.quote(str(cursor))}"
             data = self.fetch_json(api_url)
             if isinstance(data, dict) and isinstance(data.get("posts"), list):
                 batch = data["posts"]
-                after_cursor = data.get("nextCursor")
+                cursor = data.get("nextCursor")
             elif isinstance(data, list):
                 batch = data
-                after_cursor = None
+                cursor = None
             else:
                 raise ValueError(
                     f"{self.newsletter_name} archive API returned {type(data).__name__}, expected list or dict with 'posts'"
@@ -156,22 +210,31 @@ class SubstackScraper(BaseScraper):
             if (
                 len(batch) < limit
                 or len(all_posts) >= self.max_posts_to_fetch
-                or not after_cursor
+                or not cursor
+                or cursor in seen_cursors
             ):
                 break
             if existing_keys:
-                tail_art = None
-                try:
-                    tail_art = self.parse_post_payload(batch[-1])
-                except ValueError:
-                    pass
-                if tail_art and self._article_key(tail_art) in existing_keys:
+                found_existing = False
+                for tail_post in reversed(batch):
+                    try:
+                        tail_art = self.parse_post_payload(tail_post)
+                    except ValueError:
+                        continue
+                    if tail_art and self._article_key(tail_art) in existing_keys:
+                        found_existing = True
+                        break
+                if found_existing:
                     break
 
         print(f"[{self.log_name}] Retrieved {len(all_posts)} posts from Substack.")
 
         parsed_articles = []
+        skipped_by_filter = 0
         for p in all_posts:
+            if not self.is_allowed_post(p):
+                skipped_by_filter += 1
+                continue
             try:
                 art = self.parse_post_payload(p)
             except ValueError as exc:
@@ -180,7 +243,11 @@ class SubstackScraper(BaseScraper):
             if art:
                 parsed_articles.append(art)
 
-        if all_posts and not parsed_articles:
+        if skipped_by_filter:
+            print(f"[{self.log_name}] Skipped {skipped_by_filter} posts outside configured filters.")
+
+        eligible_posts = len(all_posts) - skipped_by_filter
+        if eligible_posts > 0 and not parsed_articles:
             raise RuntimeError(
                 f"{self.newsletter_name} API returned posts, but none could be parsed"
             )

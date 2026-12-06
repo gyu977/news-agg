@@ -288,11 +288,275 @@ class ConcreteSourceAdapterTests(unittest.TestCase):
 
     def test_substack_adapters_are_concrete(self):
         pe = load_source_module("pragmatic-engineer").PragmaticEngineerScraper()
+        kb = load_source_module("kent-beck").KentBeckScraper()
         self.assertTrue(pe.base_url)
         self.assertEqual(pe.newsletter_name, "The Pragmatic Engineer")
         self.assertEqual(pe.article_id_prefix, "pe")
+        self.assertIsNone(pe.allowed_audiences)
+        self.assertEqual(kb.newsletter_name, "Kent Beck")
+        self.assertEqual(kb.article_id_prefix, "kb")
+        self.assertEqual(kb.allowed_audiences, ("everyone",))
+        self.assertEqual(kb.default_author, "Kent Beck")
         from common.substack_scraper import SubstackScraper
         self.assertIsInstance(pe, SubstackScraper)
+        self.assertIsInstance(kb, SubstackScraper)
+
+    def test_kent_beck_filters_non_public_audiences(self):
+        scraper = load_source_module("kent-beck").KentBeckScraper()
+        public_art = scraper.parse_post_payload({
+            "title": "Public design essay",
+            "canonical_url": "https://newsletter.kentbeck.com/p/public-design-essay",
+            "post_date": "2026-12-04T12:00:00Z",
+            "slug": "public-design-essay",
+            "audience": "everyone",
+        })
+        self.assertIsNotNone(public_art)
+        self.assertTrue(public_art.id.startswith("kb-2026-12-"))
+        self.assertEqual(public_art.author, "Kent Beck")
+        self.assertEqual(public_art.metadata["audience"], "everyone")
+
+        for restricted in ("only_paid", "only_subscribers"):
+            filtered = scraper.parse_post_payload({
+                "title": f"Restricted ({restricted})",
+                "canonical_url": f"https://newsletter.kentbeck.com/p/{restricted}",
+                "post_date": "2026-12-04T12:00:00Z",
+                "slug": restricted,
+                "audience": restricted,
+            })
+            self.assertIsNone(filtered)
+
+    def test_kent_beck_discover_all_filtered_does_not_raise(self):
+        kb_cls = load_source_module("kent-beck").KentBeckScraper
+        with tempfile.TemporaryDirectory() as tmp:
+            scraper = kb_cls()
+            scraper.source_dir = tmp
+            scraper.definition_path = os.path.join(tmp, "definition.json")
+            scraper.data_path = os.path.join(tmp, "data.json")
+            scraper.definition = None
+            scraper.articles = []
+            scraper.fetch_json = mock.Mock(return_value=[
+                {
+                    "title": "Paid only post",
+                    "canonical_url": "https://newsletter.kentbeck.com/p/paid-only",
+                    "post_date": "2026-12-01T12:00:00Z",
+                    "slug": "paid-only",
+                    "audience": "only_paid",
+                }
+            ])
+            with redirect_stdout(io.StringIO()):
+                merged = scraper.discover_and_ingest_posts()
+            self.assertEqual(merged, 0)
+            self.assertEqual(scraper.articles, [])
+
+    def test_substack_pagination_uses_cursor_and_stops_on_repeat(self):
+        kb_cls = load_source_module("kent-beck").KentBeckScraper
+        with tempfile.TemporaryDirectory() as tmp:
+            scraper = kb_cls()
+            scraper.source_dir = tmp
+            scraper.definition_path = os.path.join(tmp, "definition.json")
+            scraper.data_path = os.path.join(tmp, "data.json")
+            scraper.definition = None
+            scraper.articles = []
+            scraper.page_limit = 1
+            scraper.max_posts_to_fetch = 5
+            scraper.fetch_json = mock.Mock(side_effect=[
+                {
+                    "posts": [{
+                        "title": "Public design essay one",
+                        "canonical_url": "https://newsletter.kentbeck.com/p/essay-one",
+                        "post_date": "2026-12-04T12:00:00Z",
+                        "slug": "essay-one",
+                        "audience": "everyone",
+                    }],
+                    "nextCursor": "cur-2",
+                },
+                {
+                    "posts": [{
+                        "title": "Public design essay two",
+                        "canonical_url": "https://newsletter.kentbeck.com/p/essay-two",
+                        "post_date": "2026-11-20T12:00:00Z",
+                        "slug": "essay-two",
+                        "audience": "everyone",
+                    }],
+                    "nextCursor": "cur-2",
+                },
+            ])
+            with redirect_stdout(io.StringIO()):
+                scraper.discover_and_ingest_posts()
+            self.assertEqual(len(scraper.fetch_json.call_args_list), 2)
+            self.assertNotIn("cursor=", scraper.fetch_json.call_args_list[0][0][0])
+            self.assertIn("&cursor=cur-2", scraper.fetch_json.call_args_list[1][0][0])
+            self.assertEqual(len(scraper.articles), 2)
+
+    @staticmethod
+    def _isolated_kent_beck_scraper(tmp_dir, existing=None):
+        scraper = load_source_module("kent-beck").KentBeckScraper()
+        scraper.source_dir = tmp_dir
+        scraper.definition_path = os.path.join(tmp_dir, "definition.json")
+        scraper.data_path = os.path.join(tmp_dir, "data.json")
+        scraper.definition = None
+        scraper.articles = list(existing or [])
+        return scraper
+
+    def test_substack_incremental_early_stop_ignores_paid_tail(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            seeded = load_source_module("kent-beck").KentBeckScraper().parse_post_payload({
+                "title": "Existing public essay",
+                "canonical_url": "https://newsletter.kentbeck.com/p/existing-essay",
+                "post_date": "2026-12-01T12:00:00Z",
+                "slug": "existing-essay",
+                "audience": "everyone",
+            })
+            scraper = self._isolated_kent_beck_scraper(tmp, existing=[seeded])
+            scraper.page_limit = 2
+            scraper.max_posts_to_fetch = 10
+            scraper.fetch_json = mock.Mock(side_effect=[
+                {
+                    "posts": [
+                        {
+                            "title": "Existing public essay",
+                            "canonical_url": "https://newsletter.kentbeck.com/p/existing-essay",
+                            "post_date": "2026-12-01T12:00:00Z",
+                            "slug": "existing-essay",
+                            "audience": "everyone",
+                        },
+                        {
+                            "title": "Older paid essay",
+                            "canonical_url": "https://newsletter.kentbeck.com/p/paid-tail",
+                            "post_date": "2026-11-28T12:00:00Z",
+                            "slug": "paid-tail",
+                            "audience": "only_paid",
+                        },
+                    ],
+                    "nextCursor": "cur-2",
+                },
+                AssertionError("should not fetch page 2 when page 1 already matches existing_keys"),
+            ])
+            with redirect_stdout(io.StringIO()):
+                scraper.discover_and_ingest_posts()
+            self.assertEqual(len(scraper.fetch_json.call_args_list), 1)
+            self.assertEqual(len(scraper.articles), 1)
+
+    def test_substack_pagination_stops_on_null_cursor_and_bare_list(self):
+        post = {
+            "title": "Single public essay",
+            "canonical_url": "https://newsletter.kentbeck.com/p/single-essay",
+            "post_date": "2026-12-01T12:00:00Z",
+            "slug": "single-essay",
+            "audience": "everyone",
+        }
+        for payload in ({"posts": [post], "nextCursor": None}, [post]):
+            with tempfile.TemporaryDirectory() as tmp:
+                scraper = self._isolated_kent_beck_scraper(tmp)
+                scraper.page_limit = 1
+                scraper.max_posts_to_fetch = 5
+                scraper.fetch_json = mock.Mock(return_value=payload)
+                with redirect_stdout(io.StringIO()):
+                    scraper.discover_and_ingest_posts()
+                self.assertEqual(len(scraper.fetch_json.call_args_list), 1)
+                self.assertEqual(len(scraper.articles), 1)
+
+    def test_substack_mixed_filtered_and_malformed_raises(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            scraper = self._isolated_kent_beck_scraper(tmp)
+            scraper.fetch_json = mock.Mock(return_value=[
+                {
+                    "title": "Paid only post",
+                    "canonical_url": "https://newsletter.kentbeck.com/p/paid-only",
+                    "post_date": "2026-12-01T12:00:00Z",
+                    "slug": "paid-only",
+                    "audience": "only_paid",
+                },
+                {
+                    "title": "Public malformed post",
+                    "canonical_url": "https://newsletter.kentbeck.com/p/bad-date",
+                    "post_date": "not-a-date",
+                    "slug": "bad-date",
+                    "audience": "everyone",
+                },
+            ])
+            with redirect_stdout(io.StringIO()):
+                with self.assertRaisesRegex(RuntimeError, "none could be parsed"):
+                    scraper.discover_and_ingest_posts()
+
+    def test_substack_guest_author_extraction_and_kent_beck_author_policy(self):
+        pe = load_source_module("pragmatic-engineer").PragmaticEngineerScraper()
+        kb = load_source_module("kent-beck").KentBeckScraper()
+
+        self.assertIsNone(pe.extract_guest_author("Augmented Coding with large language models")[1])
+        self.assertIsNone(pe.extract_guest_author("Testing, with confidence")[1])
+        self.assertEqual(
+            pe.extract_guest_author("Formal methods with Hillel Wayne")[1],
+            "with Hillel Wayne",
+        )
+
+        article = kb.parse_post_payload({
+            "title": "Formal methods with Hillel Wayne",
+            "canonical_url": "https://newsletter.kentbeck.com/p/formal-methods",
+            "post_date": "2026-12-01T12:00:00Z",
+            "slug": "formal-methods",
+            "audience": "everyone",
+        })
+        self.assertIsNotNone(article)
+        self.assertEqual(article.author, "Kent Beck")
+
+    def test_substack_content_type_heuristics(self):
+        pe = load_source_module("pragmatic-engineer").PragmaticEngineerScraper()
+        kb = load_source_module("kent-beck").KentBeckScraper()
+
+        for title in ("Llamas and Genies", "Amazon Builds", "Impulse Control"):
+            self.assertEqual(pe.detect_content_type({}, title), "article")
+            self.assertEqual(kb.detect_content_type({}, title), "article")
+
+        self.assertEqual(pe.detect_content_type({}, "Live AMA with Builders"), "video")
+        self.assertEqual(kb.detect_content_type({"podcast_url": "https://example.com/ep.mp3"}, "Episode 1"), "video")
+        self.assertEqual(pe.detect_content_type({}, "The Pulse: Hiring recovers"), "pulse")
+        self.assertEqual(kb.detect_content_type({}, "The Pulse: Hiring recovers"), "article")
+
+    def test_kent_beck_post_filters_missing_audience_threads_and_external_links(self):
+        kb = load_source_module("kent-beck").KentBeckScraper()
+
+        missing_audience = kb.parse_post_payload({
+            "title": "Default public post",
+            "canonical_url": "https://newsletter.kentbeck.com/p/default-public",
+            "post_date": "2026-12-01T12:00:00Z",
+            "slug": "default-public",
+            "type": "newsletter",
+        })
+        self.assertIsNotNone(missing_audience)
+        self.assertEqual(missing_audience.metadata["audience"], "everyone")
+
+        thread_post = kb.parse_post_payload({
+            "title": "Subscriber thread",
+            "canonical_url": "https://newsletter.kentbeck.com/p/thread",
+            "post_date": "2026-12-01T12:00:00Z",
+            "slug": "thread",
+            "audience": "everyone",
+            "type": "thread",
+        })
+        self.assertIsNone(thread_post)
+
+        cross_post = kb.parse_post_payload({
+            "title": "Guest cross post",
+            "canonical_url": "https://other.substack.com/p/cross-post",
+            "post_date": "2026-12-01T12:00:00Z",
+            "slug": "cross-post",
+            "audience": "everyone",
+            "type": "newsletter",
+        })
+        self.assertIsNone(cross_post)
+
+    def test_kent_beck_normalizer_round_trip(self):
+        from tools.normalize_data import REPORT_ONLY_STATS, normalize_source
+
+        kb_path = os.path.join(REPO_ROOT, "data-sources", "kent-beck", "data.json")
+        with open(kb_path, encoding="utf-8") as stream:
+            records = json.load(stream)
+
+        normalized, stats = normalize_source("kent-beck", records, definition=None)
+        mutating = {k: v for k, v in stats.items() if k not in REPORT_ONLY_STATS and v}
+        self.assertEqual(mutating, {})
+        self.assertTrue(all(re.match(r"^kb-\d{4}-\d{2}-[0-9a-f]{6}$", r["id"]) for r in normalized))
 
     def test_simon_willison_adapter_is_concrete(self):
         sw = load_source_module("simon-willison").SimonWillisonScraper()
@@ -545,6 +809,7 @@ class BuilderSafetyTests(unittest.TestCase):
             "andriy-burkov-ai": "Burkov AI",
             "dear-architects": "Dear Architects",
             "future-software-development": "Thoughtworks FOSE",
+            "kent-beck": "Kent Beck",
             "my-collected-articles": "Editor's Radar",
             "pragmatic-engineer": "Pragmatic Eng.",
             "the-week-ahead": "The Week Ahead",

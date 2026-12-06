@@ -1,5 +1,71 @@
 [
   {
+    "id": "pe-2026-12-8a6632",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-03",
+    "date_str": "3 December 2026",
+    "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+    "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+    "author": null,
+    "description": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+    "category": "Tech Industry, Jobs & Careers",
+    "is_spotlight": false,
+    "type": "pulse",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "only_paid",
+      "slug": "the-pulse-new-gig-offers-devs-150"
+    }
+  },
+  {
+    "id": "pe-2026-12-408e34",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-02",
+    "date_str": "2 December 2026",
+    "title": "How Ramp builds with AI",
+    "link": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+    "author": null,
+    "description": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "video",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "how-ramp-builds-with-ai"
+    }
+  },
+  {
+    "id": "pe-2026-12-33b211",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-01",
+    "date_str": "1 December 2026",
+    "title": "Inside Ramp's AI Transformation",
+    "link": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+    "author": null,
+    "description": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "only_paid",
+      "slug": "inside-ramps-ai-transformation"
+    }
+  },
+  {
     "id": "pe-2026-11-8bc07d",
     "newsletter": "The Pragmatic Engineer",
     "issue_number": null,

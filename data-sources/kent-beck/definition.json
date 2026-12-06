@@ -1,0 +1,102 @@
+{
+  "source_id": "kent-beck",
+  "name": "Kent Beck",
+  "author": "Kent Beck",
+  "official_site": "https://newsletter.kentbeck.com/",
+  "archive_url": "https://newsletter.kentbeck.com/archive",
+  "parsed_issues": {
+    "count": 9,
+    "issues": [
+      {
+        "id": "kb-2026-12-668799",
+        "date": "2026-12-04",
+        "date_str": "4 December 2026",
+        "title": "Human Needs >> Genie Needs",
+        "url": "https://newsletter.kentbeck.com/p/human-needs-genie-needs",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-11-2f9722",
+        "date": "2026-11-25",
+        "date_str": "25 November 2026",
+        "title": "You Don’t Get Paid For What You Did, But For What You’re Going To Do",
+        "url": "https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-10-35aef3",
+        "date": "2026-10-30",
+        "date_str": "30 October 2026",
+        "title": "Trust Is the Binding Constraint",
+        "url": "https://newsletter.kentbeck.com/p/trust-is-the-binding-constraint",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-10-c8299f",
+        "date": "2026-10-13",
+        "date_str": "13 October 2026",
+        "title": "Decompose Run-On Tests",
+        "url": "https://newsletter.kentbeck.com/p/decompose-run-on-tests",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-09-3bf5b1",
+        "date": "2026-09-29",
+        "date_str": "29 September 2026",
+        "title": "Mathematicians, Here’s a Way To Think About Your Existential Crisis",
+        "url": "https://newsletter.kentbeck.com/p/mathematicians-heres-a-way-to-think",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-09-231a7e",
+        "date": "2026-09-02",
+        "date_str": "2 September 2026",
+        "title": "Reject Change, Sometimes",
+        "url": "https://newsletter.kentbeck.com/p/reject-change-sometimes",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-08-ec3b7a",
+        "date": "2026-08-14",
+        "date_str": "14 August 2026",
+        "title": "Baking a Model",
+        "url": "https://newsletter.kentbeck.com/p/baking-a-model",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-07-0daa28",
+        "date": "2026-07-30",
+        "date_str": "30 July 2026",
+        "title": "Canon 3X: Explore/Expand/Extract",
+        "url": "https://newsletter.kentbeck.com/p/canon-3x-exploreexpandextract",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-07-c98e9f",
+        "date": "2026-07-14",
+        "date_str": "14 July 2026",
+        "title": "The Beginnings of an Idea: XP is Long Volatility",
+        "url": "https://newsletter.kentbeck.com/p/the-beginnings-of-an-idea-xp-is-long",
+        "quotes": []
+      }
+    ],
+    "last_parsed_issue": "kb-2026-12-668799",
+    "last_parsed_date": "2026-12-04"
+  },
+  "default_header": "### Kent Beck's Software Design: Tidy First?",
+  "short_name": "Kent Beck",
+  "sponsor_domains": [],
+  "archive_retention_days": null,
+  "has_archive": true,
+  "static": false,
+  "refresh_enabled": true,
+  "refresh_disabled_reason": "",
+  "selectors_spec": {
+    "api_archive_endpoint": "https://newsletter.kentbeck.com/api/v1/archive?sort=new",
+    "allowed_audiences": [
+      "everyone"
+    ]
+  },
+  "article_id_prefix": "kb",
+  "description": "Kent Beck's essays on software design, Tidy First?, testing, and engineering craft (public posts)."
+}

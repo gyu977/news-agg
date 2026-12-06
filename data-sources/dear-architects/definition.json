@@ -5,8 +5,21 @@
   "official_site": "https://deararchitects.xyz/",
   "archive_url": "https://www.deararchitects.xyz/archive",
   "parsed_issues": {
-    "count": 100,
+    "count": 101,
     "issues": [
+      {
+        "id": "319",
+        "date": "2026-12-05",
+        "date_str": "5 December 2026",
+        "title": "Why your architecture docs need a story - #319 Dear Architects",
+        "url": "https://preview.mailerlite.io/preview/1235400/emails/206051934694540824",
+        "quotes": [
+          {
+            "text": "A program is never less than 90% complete, and never more than 95% complete",
+            "author": "Terry Baker"
+          }
+        ]
+      },
       {
         "id": "318",
         "date": "2026-11-28",
@@ -1288,8 +1301,8 @@
         ]
       }
     ],
-    "last_parsed_issue": "318",
-    "last_parsed_date": "2026-11-28"
+    "last_parsed_issue": "319",
+    "last_parsed_date": "2026-12-05"
   },
   "default_header": "### Luca Mezzalira's Dear Architects",
   "short_name": "Dear Architects",

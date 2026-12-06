@@ -1,0 +1,202 @@
+[
+  {
+    "id": "kb-2026-12-668799",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-12-04",
+    "date_str": "4 December 2026",
+    "title": "Human Needs >> Genie Needs",
+    "link": "https://newsletter.kentbeck.com/p/human-needs-genie-needs",
+    "author": "Kent Beck",
+    "description": "A what-if",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "human-needs-genie-needs"
+    }
+  },
+  {
+    "id": "kb-2026-11-2f9722",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-11-25",
+    "date_str": "25 November 2026",
+    "title": "You Don’t Get Paid For What You Did, But For What You’re Going To Do",
+    "link": "https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "you-dont-get-paid-for-what-you-did"
+    }
+  },
+  {
+    "id": "kb-2026-10-35aef3",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-10-30",
+    "date_str": "30 October 2026",
+    "title": "Trust Is the Binding Constraint",
+    "link": "https://newsletter.kentbeck.com/p/trust-is-the-binding-constraint",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "trust-is-the-binding-constraint"
+    }
+  },
+  {
+    "id": "kb-2026-10-c8299f",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-10-13",
+    "date_str": "13 October 2026",
+    "title": "Decompose Run-On Tests",
+    "link": "https://newsletter.kentbeck.com/p/decompose-run-on-tests",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Software Testing, Quality & Observability",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "decompose-run-on-tests"
+    }
+  },
+  {
+    "id": "kb-2026-09-3bf5b1",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-09-29",
+    "date_str": "29 September 2026",
+    "title": "Mathematicians, Here’s a Way To Think About Your Existential Crisis",
+    "link": "https://newsletter.kentbeck.com/p/mathematicians-heres-a-way-to-think",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "mathematicians-heres-a-way-to-think"
+    }
+  },
+  {
+    "id": "kb-2026-09-231a7e",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-09-02",
+    "date_str": "2 September 2026",
+    "title": "Reject Change, Sometimes",
+    "link": "https://newsletter.kentbeck.com/p/reject-change-sometimes",
+    "author": "Kent Beck",
+    "description": "Volatility, Shannon's Demon, & Free Money",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "reject-change-sometimes"
+    }
+  },
+  {
+    "id": "kb-2026-08-ec3b7a",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-08-14",
+    "date_str": "14 August 2026",
+    "title": "Baking a Model",
+    "link": "https://newsletter.kentbeck.com/p/baking-a-model",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Large Language Models & Evaluation Infrastructure",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "baking-a-model"
+    }
+  },
+  {
+    "id": "kb-2026-07-0daa28",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-07-30",
+    "date_str": "30 July 2026",
+    "title": "Canon 3X: Explore/Expand/Extract",
+    "link": "https://newsletter.kentbeck.com/p/canon-3x-exploreexpandextract",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "canon-3x-exploreexpandextract"
+    }
+  },
+  {
+    "id": "kb-2026-07-c98e9f",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-07-14",
+    "date_str": "14 July 2026",
+    "title": "The Beginnings of an Idea: XP is Long Volatility",
+    "link": "https://newsletter.kentbeck.com/p/the-beginnings-of-an-idea-xp-is-long",
+    "author": "Kent Beck",
+    "description": "What does this mean?",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "the-beginnings-of-an-idea-xp-is-long"
+    }
+  }
+]

@@ -91,6 +91,7 @@ python3 -m unittest discover -s tests
 | **10** | **InfoQ Architecture** | InfoQ Editorial Team | Web Scraper & Newsletter Archive | Unlimited |
 | **11** | **InfoQ Java** | Michael Redlich / InfoQ | Web Scraper & RSS Feed | Curated (30 Days Rolling) |
 | **12** | **The Week Ahead** | Above | Curated Radar & LinkedIn | Curated Radar |
+| **13** | **Kent Beck** | Kent Beck | Substack JSON API (Public Posts) | Unlimited |
 
 ---
 
@@ -136,6 +137,7 @@ news-agg/
 │   ├── martin-fowler/          # definition.json, data.json, scraper.py
 │   ├── infoq-architecture/     # definition.json, data.json, scraper.py
 │   ├── infoq-java/             # definition.json, data.json, scraper.py
+│   ├── kent-beck/              # definition.json, data.json, scraper.py
 │   └── the-week-ahead/         # definition.json, data.json, scraper.py
 │
 └── generated/                  # Generated Markdown deliverables (local, git-ignored)

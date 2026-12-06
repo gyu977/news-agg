@@ -1,5 +1,32 @@
 [
   {
+    "id": "others-2026-12-782e6c",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "December 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-12-10",
+    "date_str": "10 December 2026",
+    "title": "Expert Showcase: Architecture Meets Harness Engineering",
+    "link": "https://www.oreilly.com/live-events/expert-showcase-architecture-meets-harness-engineering/0642572451028/0642572451011/",
+    "author": "Neal Ford (O'Reilly)",
+    "description": "Live O'Reilly showcase (10 December 2026, 16:00–20:00 UTC) hosted by Neal Ford on bridging software architecture—fitness functions, constraints expressed as code, resilience patterns, and feedback loops—with AI agent harness engineering.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "conference",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
+    ],
+    "metadata": {}
+  },
+  {
     "id": "others-2026-11-08353d",
     "newsletter": "Editor's Radar",
     "issue_number": null,

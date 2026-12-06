@@ -5,8 +5,32 @@
   "official_site": "https://newsletter.pragmaticengineer.com/",
   "archive_url": "https://newsletter.pragmaticengineer.com/archive",
   "parsed_issues": {
-    "count": 62,
+    "count": 65,
     "issues": [
+      {
+        "id": "pe-2026-12-8a6632",
+        "date": "2026-12-03",
+        "date_str": "3 December 2026",
+        "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+        "quotes": []
+      },
+      {
+        "id": "pe-2026-12-408e34",
+        "date": "2026-12-02",
+        "date_str": "2 December 2026",
+        "title": "How Ramp builds with AI",
+        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+        "quotes": []
+      },
+      {
+        "id": "pe-2026-12-33b211",
+        "date": "2026-12-01",
+        "date_str": "1 December 2026",
+        "title": "Inside Ramp's AI Transformation",
+        "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "quotes": []
+      },
       {
         "id": "pe-2026-11-8bc07d",
         "date": "2026-11-25",
@@ -504,8 +528,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "pe-2026-11-8bc07d",
-    "last_parsed_date": "2026-11-25"
+    "last_parsed_issue": "pe-2026-12-8a6632",
+    "last_parsed_date": "2026-12-03"
   },
   "default_header": "### Gergely Orosz's The Pragmatic Engineer",
   "short_name": "Pragmatic Eng.",

@@ -1,3 +1,43 @@
+# News Digest — Edition 2026.12.06
+
+
+### 🌟 Access the Dashboard
+* **[Open Live Web Dashboard](https://gyu977.github.io/news-agg/)**
+
+---
+
+### 🎣 What's New: Fresh weekly catch
+
+We refreshed our sources for the December 6 edition—including *Dear Architects #319*, *Token by Token #34*, *Andriy Burkov AI #354*, *The Pragmatic Engineer*, *Simon Willison's Weblog*, *Martin Fowler*, *InfoQ Java*, *Kent Beck*, and *Editor's Radar*—and pulled together grounded reads on software factories and validation, agent skill ecosystems and MCP updates, inference and LLM evaluation, and architectural storytelling:
+
+- **[How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/)** *(Token by Token #34 · Spotlight)* & **[What validation looks like in a two-person software factory](https://cate.blog/2026/12/01/what-validation-looks-like-in-a-two-person-software-factory/)** *(Dear Architects #319)*
+  > Inside OpenAI's four-component Performance Factory (task tracker, dispatch loop, cloud Codex API, and change subscriptions), paired with a practitioner breakdown of what designing validation systems actually looks like inside a two-person software factory.
+- **[Inside Ramp's AI Transformation](https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation)** *(The Pragmatic Engineer)* & **[Making Skyscanner more accessible: every critical fix merged in three hours](https://medium.com/@SkyscannerEng/making-skyscanner-more-accessible-every-critical-fix-merged-in-three-hours-ef4fe2f5e3ca)** *(Dear Architects #319)*
+  > Seven key decisions that turned Ramp "AI-native" within two years (alongside *[How Ramp builds with AI](https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai)*), paired with Skyscanner engineering clearing 55 accessibility audit defects—previously estimated at roughly 9 months—in three hours using agent-prepared draft pull requests.
+- **[MCP servers can now ship skills, run tasks, and more with Claude](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more)** *(Token by Token #34)* & **[Four layers of context engineering for production AI agents](https://aws.amazon.com/blogs/machine-learning/four-layers-of-context-engineering-for-production-ai-agents-how-deep-insight-applies-them-in-working-code/)** — AWS *(Burkov AI #354)*
+  > Anthropic introduces Skills over MCP in public beta alongside generally available Tasks and Elicitation for longer-running agent workflows, paired with AWS detailing four layers of context engineering implemented in open-source Deep Insight.
+- **[How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)** *(Token by Token #34)* & **[Decision models take 26% of requests](https://vercel.com/blog/ai-gateway-production-index-november-2026)** *(Burkov AI #354)*
+  > DoorDash cuts search costs by more than 98% on query intent understanding using Decoupled Search Grounding backed by catalog and web evidence, paired with Vercel's November 2026 AI Gateway Production Index showing decision models handling 26% of requests.
+- **[Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent](https://www.infoq.com/articles/scoring-ai-test-automation/)** *(Dear Architects #319)* & **[Don't let Claude Code design your LLM judges](https://www.decodingai.com/p/write-your-own-llm-judges)** *(Burkov AI #354)*
+  > Comparing seven AI testing systems across reliability, perception, and intent where pass rates alone mislead, alongside a warning to write your own LLM-as-a-judge evaluation criteria rather than outsourcing judge design to a coding agent.
+- **[Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents](https://arxiv.org/pdf/2609.00006)** *(Token by Token #34)* & **[Powering open infrastructure for autonomous agents](https://cloud.google.com/blog/products/containers-kubernetes/open-infrastructure-for-autonomous-agents-comes-to-cncf)** — Google *(Burkov AI #354)*
+  > An anatomy of agent harnesses from 100-line research baselines to million-line CLIs across seven subsystems, paired with Google bringing open infrastructure for autonomous agents to the CNCF.
+- **[Inference Performance Index: changing the way we measure inference capacity](https://epoch.ai/publications/inference-performance-index)** *(Burkov AI #354)* & **[Datadog State of Java Report](https://www.infoq.com/news/2026/12/datadog-java-report-2026/)** — Ben Evans *(InfoQ Java)*
+  > Epoch AI's Inference Performance Index for measuring inference capacity, paired with Ben Evans on Datadog's telemetry-based State of Java report (alongside *[Java News Roundup](https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/)* covering JDK 28's Vector API and Quarkus 4.0).
+- **[Lesson 225 - Architecture Narrative Act One](https://developertoarchitect.com/lessons/lesson225.html)** *(Dear Architects #319 · Spotlight)* & **[Organisational Dysfunctions](https://leanpub.com/organisationaldysfunctions)** *(Dear Architects #319)*
+  > Structuring architectural proposals using a three-act narrative (Setup, introduction, and exposition), paired with why agile and digital transformations stall without structural organizational change.
+- **[The Personal Software Platform: Making User-Owned Applications Safe](https://medium.com/@springrod/the-personal-software-platform-making-user-owned-applications-safe-9f79b88a1e6a)** — Rod Johnson *(Editor's Radar)* & **[Lenny's Podcast: Coding is solved—now what do we do?](https://simonwillison.net/2026/Nov/29/lennys-podcast/)** — Simon Willison *(Simon Willison's Weblog)*
+  > Rod Johnson on decoupling disposable AI-generated user UIs from a governed shared context layer, paired with Simon Willison on what changes for engineers next (alongside *[How AI Is changing data science interviews](https://read.futureproofds.com/p/how-ai-is-changing-data-science-interviews)* in *Burkov AI #354* and *[The Pulse: new gig offers devs $150-$250p/h to train AI models](https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150)* in *The Pragmatic Engineer*).
+
+---
+
+### 🛠️ Net & Tackle Maintenance
+
+- **Kent Beck Substack Trial Source (`kent-beck`)**: Added `KentBeckScraper` on top of `SubstackScraper` with `allowed_audiences = ("everyone",)` so only public essays are ingested (`9` archived posts, `5` in the 90-day dashboard view), along with a `.badge-kb` dashboard pill and `kb` ID prefix.
+- **Substack `cursor` Pagination Fix**: Updated `SubstackScraper.discover_and_ingest_posts()` to send `&cursor=` instead of `&after=` when paginating `/api/v1/archive` and added a `seen_cursors` loop guard.
+
+---
+
 # News Digest — Edition 2026.11.30
 
 

@@ -5,8 +5,16 @@
   "official_site": "https://www.tokenbytoken.ai/",
   "archive_url": "https://www.tokenbytoken.ai/",
   "parsed_issues": {
-    "count": 33,
+    "count": 34,
     "issues": [
+      {
+        "id": "34",
+        "date": "2026-12-03",
+        "date_str": "3 December 2026",
+        "title": "How DoorDash cut LLM search costs by 98% - #34 token by token",
+        "url": "https://preview.mailerlite.io/preview/2096144/emails/205839621892867841",
+        "quotes": []
+      },
       {
         "id": "33",
         "date": "2026-11-25",
@@ -272,8 +280,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "33",
-    "last_parsed_date": "2026-11-25"
+    "last_parsed_issue": "34",
+    "last_parsed_date": "2026-12-03"
   },
   "default_header": "### Luca Mezzalira's Token by Token",
   "short_name": "Token by Token",

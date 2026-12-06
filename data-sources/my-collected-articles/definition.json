@@ -5,8 +5,16 @@
   "official_site": "",
   "archive_url": "",
   "parsed_issues": {
-    "count": 6,
+    "count": 7,
     "issues": [
+      {
+        "id": "collected-december-2026",
+        "date": "2026-12-10",
+        "date_str": "December 2026",
+        "title": "Collected articles — December 2026",
+        "url": "",
+        "quotes": []
+      },
       {
         "id": "collected-november-2026",
         "date": "2026-11-25",
@@ -56,8 +64,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "collected-november-2026",
-    "last_parsed_date": "2026-11-25"
+    "last_parsed_issue": "collected-december-2026",
+    "last_parsed_date": "2026-12-10"
   },
   "default_header": "### Editor's Radar",
   "short_name": "Editor's Radar",

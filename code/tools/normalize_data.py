@@ -63,6 +63,7 @@ ID_PREFIXES = {
     "future-software-development": "fose",
     "infoq-architecture": "infoq",
     "infoq-java": "java",
+    "kent-beck": "kb",
     "martin-fowler": "mf",
     "my-collected-articles": "others",
     "pragmatic-engineer": "pe",
