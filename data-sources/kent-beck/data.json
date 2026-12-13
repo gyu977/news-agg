@@ -1,5 +1,27 @@
 [
   {
+    "id": "kb-2026-12-937070",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-12-08",
+    "date_str": "8 December 2026",
+    "title": "Human Need: Flow",
+    "link": "https://newsletter.kentbeck.com/p/human-need-flow",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "human-need-flow"
+    }
+  },
+  {
     "id": "kb-2026-12-668799",
     "newsletter": "Kent Beck",
     "issue_number": null,

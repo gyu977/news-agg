@@ -5,8 +5,32 @@
   "official_site": "https://newsletter.pragmaticengineer.com/",
   "archive_url": "https://newsletter.pragmaticengineer.com/archive",
   "parsed_issues": {
-    "count": 65,
+    "count": 68,
     "issues": [
+      {
+        "id": "pe-2026-12-35ec53",
+        "date": "2026-12-10",
+        "date_str": "10 December 2026",
+        "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+        "quotes": []
+      },
+      {
+        "id": "pe-2026-12-0dde77",
+        "date": "2026-12-09",
+        "date_str": "9 December 2026",
+        "title": "Building a bare-metal cloud provider with 48 people: Railway",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "quotes": []
+      },
+      {
+        "id": "pe-2026-12-889eea",
+        "date": "2026-12-08",
+        "date_str": "8 December 2026",
+        "title": "What’s a “software factory” anyway?",
+        "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+        "quotes": []
+      },
       {
         "id": "pe-2026-12-8a6632",
         "date": "2026-12-03",
@@ -528,8 +552,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "pe-2026-12-8a6632",
-    "last_parsed_date": "2026-12-03"
+    "last_parsed_issue": "pe-2026-12-35ec53",
+    "last_parsed_date": "2026-12-10"
   },
   "default_header": "### Gergely Orosz's The Pragmatic Engineer",
   "short_name": "Pragmatic Eng.",

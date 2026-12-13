@@ -19,6 +19,10 @@ Supported formats:
 
 ## ✅ Processed Articles
 
+### Processed on 2026-12-13 16:24:
+- **JVM Advent** - [JVM Advent Calendar 2026](https://www.javaadvent.com/calendar)
+
+
 ### Processed on 2026-12-06 17:53:
 - **Neal Ford (O'Reilly)** - [Expert Showcase: Architecture Meets Harness Engineering](https://www.oreilly.com/live-events/expert-showcase-architecture-meets-harness-engineering/0642572451028/0642572451011/)
 

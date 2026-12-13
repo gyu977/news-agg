@@ -5,8 +5,16 @@
   "official_site": "https://www.linkedin.com/newsletters/artificial-intelligence-6598352935271358464/",
   "archive_url": "https://www.linkedin.com/newsletters/artificial-intelligence-6598352935271358464/",
   "parsed_issues": {
-    "count": 22,
+    "count": 23,
     "issues": [
+      {
+        "id": "355",
+        "date": "2026-12-10",
+        "date_str": "10 December 2026",
+        "title": "Artificial Intelligence #355",
+        "url": "https://www.linkedin.com/pulse/copy-artificial-intelligence-354-andriy-burkov-54b4c/",
+        "quotes": []
+      },
       {
         "id": "354",
         "date": "2026-12-03",
@@ -184,8 +192,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "354",
-    "last_parsed_date": "2026-12-03"
+    "last_parsed_issue": "355",
+    "last_parsed_date": "2026-12-10"
   },
   "default_header": "### Andriy Burkov's Artificial Intelligence",
   "short_name": "Burkov AI",

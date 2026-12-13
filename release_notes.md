@@ -1,3 +1,36 @@
+# News Digest — Edition 2026.12.13
+
+
+### 🌟 Access the Dashboard
+* **[Open Live Web Dashboard](https://gyu977.github.io/news-agg/)**
+
+---
+
+### 🎣 What's New: Fresh weekly catch
+
+We refreshed our sources for the December 13 edition—including *Dear Architects #320*, *Token by Token #35*, *Andriy Burkov AI #355*, *The Pragmatic Engineer*, *Kent Beck*, *InfoQ Java*, *Simon Willison's Weblog*, and *Editor's Radar*—and pulled together grounded reads on architecture as code and agentic reliability, enterprise coding-agent workflows and evals, LLM inference optimization, AI monetization and regulation, and cloud/Java runtime updates:
+
+- **[Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM](https://www.infoq.com/articles/architecture-as-code-finos-calm/)** *(Dear Architects #320 · Spotlight)* & **[Agentic Reliability Engineering](https://link.amazon/B0dZ441Nd)** *(Token by Token #35 · Spotlight & [Dear Architects #320](https://link.amazon/B0hke1vCW))*
+  > Avoiding architecture diagram rot in regulated enterprises with FINOS CALM's architecture-as-code approach, paired with how Agentic Reliability Engineering extends SRE from repeatable tasks to real-time autonomous decisions within clear guardrails.
+- **[What’s a “software factory” anyway?](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory)** *(The Pragmatic Engineer)* & **[Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](https://arxiv.org/pdf/2612.15607v1)** *(Dear Architects #320)*
+  > Scrutinizing the "software factory" label and whether AI coding agents make this era different from past attempts, paired with an industrial experience report arguing that when producing and testing a prototype becomes cheaper than estimating it, much Agile ceremony loses its justification.
+- **[How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)** *(Token by Token #35 · Dear Architects #320)* & **[AI is dramatically accelerating AI research right now](https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai)** *(Burkov AI #355)*
+  > Anthropic forward-deployed engineers' process for taking an agent from idea to production, paired with an essay on how AI is accelerating AI research itself.
+- **[How Airbnb evaluates coding models](https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/)** *(Token by Token #35)* & **[Distributional Guarantees and Sealed Decision Manifests](https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/)** *(Token by Token #35)*
+  > Airbnb running 14 benchmark suites across 241 real engineering tasks on every release (finding no single lab owns the efficiency frontier), paired with designing dependable non-deterministic AI boundaries alongside **[Analytics Agent Bench: Lessons from 150+ runs](https://contextandchaos.substack.com/p/analytics-agent-bench-lessons-from)** *(Burkov AI #355)*.
+- **[Three LLM Cost Optimization Patterns](https://www.honeycomb.io/blog/llm-cost-optimization-patterns)** *(Token by Token #35)* & **[Together Compiler: Continual compilation for AI inference](https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference)** — Together AI *(Burkov AI #355)*
+  > Practical LLM cost optimization patterns that preserve workflow quality alongside Together AI's continual compilation for inference, **[Kimi K3.1 Pro: The most capable 3T-class open-weight model](https://www.kimi.ai/blog/kimi-k3-1-pro)**, **[Can LLMs redesign themselves as they train?](https://www.doubleai.com/research/can-llms-redesign-themselves-as-they-train)**, and **[WhiteMatter: All-to-All Cross-Layer Connections via KV Source Mixing](https://www.chapterpal.com/ebook/f4133bd4-3972-4633-a163-02434ae8dfbd/chapter/2e5fb6ad-f9c3-43e2-a906-eee0d9ce4b54)** *(Burkov AI #355)*.
+- **[Pattern Engineering](https://revyl.com/blog/pattern-engineering/)** *(Dear Architects #320)* & **[Human Need: Flow](https://newsletter.kentbeck.com/p/human-need-flow)** — Kent Beck *(Kent Beck)*
+  > Where engineering leverage concentrates as agent work volume explodes, alongside Kent Beck on the human need for flow.
+- **[The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft)** *(The Pragmatic Engineer)* & **[Google admits AI search makes less money, but it’s fixing that with more ads](https://arstechnica.com/gadgets/2026/10/google-admits-ai-search-makes-less-money-but-its-fixing-that-with-more-ads/)** — Ars Technica *(Burkov AI #355)*
+  > Closed-lab regulatory lobbying over open models in *The Pulse*, paired with Google and OpenAI monetizing AI search and chatbot tiers through ads (plus **[How Google integrates ads into LLM output](https://support.google.com/google-ads/answer/18826097)** and **[OpenAI tests advertisements for U.S. chatbot users in free and lower-cost tiers](https://www.deeplearning.ai/the-batch/openai-tests-advertisements-for-u-s-chatbot-users-in-free-and-lower-cost-tiers)** in *Burkov AI #355*).
+- **[Building a bare-metal cloud provider with 48 people: Railway](https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider)** *(The Pragmatic Engineer)* & **[dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)** — Simon Willison *(Simon Willison's Weblog)*
+  > How Railway's sub-50-person remote team runs a bare-metal cloud and what it learned from a recent security breach, alongside Simon Willison on publishing SQLite databases over AT Protocol and live transcription with **[Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/)**.
+- **[Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More](https://www.infoq.com/news/2026/12/quarkus-4-0/)** — Diogo Carleto *(InfoQ Java)* & **[JEP 546 Lets ZGC Size its Own Heap in JDK 28, behind an Opt-In Flag](https://www.infoq.com/news/2026/12/jep-546-jdk-28/)** — A N M Bazlur Rahman *(InfoQ Java)*
+  > Quarkus 4.0 raising the minimum Java baseline to Java 21 with Vert.x 5, Netty 4.2, Jackson 3, Hibernate ORM 8, and Quarkus Data, paired with JDK 28's opt-in adaptive ZGC heap sizing (alongside Michael Redlich's *[Java News Roundup](https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/)* and the annual **[JVM Advent Calendar 2026](https://www.javaadvent.com/calendar)** in *Editor's Radar*).
+
+---
+
 # News Digest — Edition 2026.12.06
 
 

@@ -1,5 +1,32 @@
 [
   {
+    "id": "others-2026-12-30dffd",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "December 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-12-13",
+    "date_str": "13 December 2026",
+    "title": "JVM Advent Calendar 2026",
+    "link": "https://www.javaadvent.com/calendar",
+    "author": "JVM Advent",
+    "description": "Annual community JVM Advent Calendar (Dec 1–24, 2026) publishing 24 daily technical articles on Java, Kotlin, Project Valhalla, Project Panama, testing, and AI-assisted JVM engineering.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "conference",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
+    ],
+    "metadata": {}
+  },
+  {
     "id": "others-2026-12-782e6c",
     "newsletter": "Editor's Radar",
     "issue_number": null,

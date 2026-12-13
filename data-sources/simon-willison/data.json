@@ -1,5 +1,45 @@
 [
   {
+    "id": "sw-2026-12-9a633c",
+    "newsletter": "Simon Willison's Weblog",
+    "issue_number": null,
+    "issue_title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "issue_link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "date": "2026-12-09",
+    "date_str": "9 December 2026",
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "author": "Simon Willison",
+    "description": "",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "sw-2026-12-ebacc5",
+    "newsletter": "Simon Willison's Weblog",
+    "issue_number": null,
+    "issue_title": "A web app for running live transcription through Cohere Transcribe 2",
+    "issue_link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "date": "2026-12-07",
+    "date_str": "7 December 2026",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "author": "Simon Willison",
+    "description": "",
+    "category": "Large Language Models & Evaluation Infrastructure",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {}
+  },
+  {
     "id": "sw-2026-11-bac68c",
     "newsletter": "Simon Willison's Weblog",
     "issue_number": null,

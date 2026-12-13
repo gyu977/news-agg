@@ -5,8 +5,16 @@
   "official_site": "https://simonwillison.net/",
   "archive_url": "https://simonwillison.net/atom/entries/",
   "parsed_issues": {
-    "count": 5,
+    "count": 6,
     "issues": [
+      {
+        "id": "2026-12",
+        "date": "2026-12-09",
+        "date_str": "9 December 2026",
+        "title": "December 2026 Blog Posts",
+        "url": "https://simonwillison.net/2026/Dec/",
+        "quotes": []
+      },
       {
         "id": "2026-11",
         "date": "2026-11-29",
@@ -48,8 +56,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "2026-11",
-    "last_parsed_date": "2026-11-29"
+    "last_parsed_issue": "2026-12",
+    "last_parsed_date": "2026-12-09"
   },
   "default_header": "### Simon Willison",
   "short_name": "Simon Willison",

@@ -5,8 +5,16 @@
   "official_site": "https://www.tokenbytoken.ai/",
   "archive_url": "https://www.tokenbytoken.ai/",
   "parsed_issues": {
-    "count": 34,
+    "count": 35,
     "issues": [
+      {
+        "id": "35",
+        "date": "2026-12-09",
+        "date_str": "9 December 2026",
+        "title": "Taking an AI agent from simple idea to production - #35 token by token",
+        "url": "https://preview.mailerlite.io/preview/2096144/emails/206411551918261611",
+        "quotes": []
+      },
       {
         "id": "34",
         "date": "2026-12-03",
@@ -280,8 +288,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "34",
-    "last_parsed_date": "2026-12-03"
+    "last_parsed_issue": "35",
+    "last_parsed_date": "2026-12-09"
   },
   "default_header": "### Luca Mezzalira's Token by Token",
   "short_name": "Token by Token",

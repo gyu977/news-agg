@@ -1,5 +1,73 @@
 [
   {
+    "id": "pe-2026-12-35ec53",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-10",
+    "date_str": "10 December 2026",
+    "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+    "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+    "author": null,
+    "description": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+    "category": "Large Language Models & Evaluation Infrastructure",
+    "is_spotlight": false,
+    "type": "pulse",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "only_paid",
+      "slug": "the-pulse-anthropic-and-microsoft"
+    }
+  },
+  {
+    "id": "pe-2026-12-0dde77",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-09",
+    "date_str": "9 December 2026",
+    "title": "Building a bare-metal cloud provider with 48 people: Railway",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+    "author": "with Jake Cooper",
+    "description": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it ‘remote’, and what the team learned from its recent security breach",
+    "category": "Cloud Infrastructure & System Reliability",
+    "is_spotlight": false,
+    "type": "video",
+    "hide": false,
+    "user_overrides": [
+      "author"
+    ],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "building-a-bare-metal-cloud-provider"
+    }
+  },
+  {
+    "id": "pe-2026-12-889eea",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-08",
+    "date_str": "8 December 2026",
+    "title": "What’s a “software factory” anyway?",
+    "link": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+    "author": null,
+    "description": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "only_paid",
+      "slug": "what-is-a-software-factory"
+    }
+  },
+  {
     "id": "pe-2026-12-8a6632",
     "newsletter": "The Pragmatic Engineer",
     "issue_number": null,

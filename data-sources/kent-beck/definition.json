@@ -5,8 +5,16 @@
   "official_site": "https://newsletter.kentbeck.com/",
   "archive_url": "https://newsletter.kentbeck.com/archive",
   "parsed_issues": {
-    "count": 9,
+    "count": 10,
     "issues": [
+      {
+        "id": "kb-2026-12-937070",
+        "date": "2026-12-08",
+        "date_str": "8 December 2026",
+        "title": "Human Need: Flow",
+        "url": "https://newsletter.kentbeck.com/p/human-need-flow",
+        "quotes": []
+      },
       {
         "id": "kb-2026-12-668799",
         "date": "2026-12-04",
@@ -80,8 +88,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "kb-2026-12-668799",
-    "last_parsed_date": "2026-12-04"
+    "last_parsed_issue": "kb-2026-12-937070",
+    "last_parsed_date": "2026-12-08"
   },
   "default_header": "### Kent Beck's Software Design: Tidy First?",
   "short_name": "Kent Beck",
