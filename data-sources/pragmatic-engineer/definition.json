@@ -5,8 +5,16 @@
   "official_site": "https://newsletter.pragmaticengineer.com/",
   "archive_url": "https://newsletter.pragmaticengineer.com/archive",
   "parsed_issues": {
-    "count": 68,
+    "count": 69,
     "issues": [
+      {
+        "id": "pe-2026-12-2ec4fe",
+        "date": "2026-12-15",
+        "date_str": "15 December 2026",
+        "title": "One dev, a new language, three months: the story of Exact",
+        "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+        "quotes": []
+      },
       {
         "id": "pe-2026-12-35ec53",
         "date": "2026-12-10",
@@ -552,8 +560,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "pe-2026-12-35ec53",
-    "last_parsed_date": "2026-12-10"
+    "last_parsed_issue": "pe-2026-12-2ec4fe",
+    "last_parsed_date": "2026-12-15"
   },
   "default_header": "### Gergely Orosz's The Pragmatic Engineer",
   "short_name": "Pragmatic Eng.",

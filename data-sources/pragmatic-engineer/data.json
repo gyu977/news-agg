@@ -1,5 +1,27 @@
 [
   {
+    "id": "pe-2026-12-2ec4fe",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-15",
+    "date_str": "15 December 2026",
+    "title": "One dev, a new language, three months: the story of Exact",
+    "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+    "author": null,
+    "description": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "only_paid",
+      "slug": "exact-deepdive"
+    }
+  },
+  {
     "id": "pe-2026-12-35ec53",
     "newsletter": "The Pragmatic Engineer",
     "issue_number": null,

@@ -19,6 +19,11 @@ Supported formats:
 
 ## ✅ Processed Articles
 
+### Processed on 2026-12-15 23:17:
+- **Michael Lopp** - [A Day in the Life of a Senior Leader: Navigating Time, People, and Purpose](https://learning.oreilly.com/library/view/a-day-in/9781098162924/)
+- **Kent Beck, Cornelia Davis, Adam Zimman et al. (IT Revolution)** - [Raising Seniors: Rethinking How We Grow Engineers in the Age of AI](https://reader.itrevolution.com/download/raising-seniors)
+
+
 ### Processed on 2026-12-13 16:24:
 - **JVM Advent** - [JVM Advent Calendar 2026](https://www.javaadvent.com/calendar)
 

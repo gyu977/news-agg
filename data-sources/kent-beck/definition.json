@@ -5,8 +5,16 @@
   "official_site": "https://newsletter.kentbeck.com/",
   "archive_url": "https://newsletter.kentbeck.com/archive",
   "parsed_issues": {
-    "count": 10,
+    "count": 11,
     "issues": [
+      {
+        "id": "kb-2026-12-356a0e",
+        "date": "2026-12-14",
+        "date_str": "14 December 2026",
+        "title": "Human Need: Beauty",
+        "url": "https://newsletter.kentbeck.com/p/human-need-beauty",
+        "quotes": []
+      },
       {
         "id": "kb-2026-12-937070",
         "date": "2026-12-08",
@@ -88,8 +96,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "kb-2026-12-937070",
-    "last_parsed_date": "2026-12-08"
+    "last_parsed_issue": "kb-2026-12-356a0e",
+    "last_parsed_date": "2026-12-14"
   },
   "default_header": "### Kent Beck's Software Design: Tidy First?",
   "short_name": "Kent Beck",

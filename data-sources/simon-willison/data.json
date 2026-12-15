@@ -1,5 +1,24 @@
 [
   {
+    "id": "sw-2026-12-ee9a46",
+    "newsletter": "Simon Willison's Weblog",
+    "issue_number": null,
+    "issue_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "issue_link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "date": "2026-12-13",
+    "date_str": "13 December 2026",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "author": "Simon Willison",
+    "description": "",
+    "category": "Large Language Models & Evaluation Infrastructure",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {}
+  },
+  {
     "id": "sw-2026-12-9a633c",
     "newsletter": "Simon Willison's Weblog",
     "issue_number": null,
