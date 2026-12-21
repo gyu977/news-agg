@@ -1,5 +1,24 @@
 [
   {
+    "id": "mf-2026-12-5a7567",
+    "newsletter": "Martin Fowler",
+    "issue_number": null,
+    "issue_title": "Owning the story and outsourcing visuals to AI",
+    "issue_link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+    "date": "2026-12-17",
+    "date_str": "17 December 2026",
+    "title": "Owning the story and outsourcing visuals to AI",
+    "link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+    "author": "Sumeet Gayathri Moghe",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {}
+  },
+  {
     "id": "mf-2026-12-bedfa8",
     "newsletter": "Martin Fowler",
     "issue_number": null,

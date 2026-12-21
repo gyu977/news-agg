@@ -1,5 +1,32 @@
 [
   {
+    "id": "others-2026-12-a8611e",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "December 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-12-16",
+    "date_str": "16 December 2026",
+    "title": "Orchestrating agents has a limit",
+    "link": "https://newsletter.getdx.com/p/orchestrating-agents-has-a-limit",
+    "author": "Eirini Kalliamvakou & Scott Carey (DX)",
+    "description": "Three recent acquisitions point to where the software industry is headed: running fleets of agents. Human review attention caps effective concurrent orchestration around a small handful of agents.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
+    ],
+    "metadata": {}
+  },
+  {
     "id": "others-2026-12-ab9274",
     "newsletter": "Editor's Radar",
     "issue_number": null,
@@ -108,6 +135,33 @@
     "metadata": {}
   },
   {
+    "id": "others-2026-11-1ce9d4",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "November 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-11-30",
+    "date_str": "30 November 2026",
+    "title": "A Visual Guide to Agent Harnesses",
+    "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+    "author": "Maarten Grootendorst",
+    "description": "Exploring Pi, OpenCode, Hermes, and OpenClaw—and how wrapping the same LLM in different harnesses reshapes behavior, capabilities, persistence, and tool access.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
+    ],
+    "metadata": {}
+  },
+  {
     "id": "others-2026-11-08353d",
     "newsletter": "Editor's Radar",
     "issue_number": null,
@@ -150,6 +204,33 @@
     "type": "article",
     "hide": false,
     "user_overrides": [],
+    "metadata": {}
+  },
+  {
+    "id": "others-2026-11-0b39de",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "November 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-11-20",
+    "date_str": "20 November 2026",
+    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+    "link": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+    "author": "METR",
+    "description": "This post presents evidence from our capability evaluations of public models relevant to AI R&D acceleration.",
+    "category": "Large Language Models & Evaluation Infrastructure",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
+    ],
     "metadata": {}
   },
   {

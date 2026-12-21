@@ -1,3 +1,38 @@
+# News Digest — Edition 2026.12.21
+
+
+### 🌟 Access the Dashboard
+* **[Open Live Web Dashboard](https://gyu977.github.io/news-agg/)**
+
+---
+
+### 🎣 What's New: Fresh weekly catch
+
+We refreshed our sources for the December 21 edition—including *Dear Architects #321*, *Token by Token #36*, *Andriy Burkov AI #356*, *The Pragmatic Engineer*, *Addy Osmani*, *Martin Fowler*, *Kent Beck*, and *Editor's Radar*—and pulled together grounded reads on why coding agents follow legacy code over written rules, agent harnesses and orchestration limits, production GenAI observability and testing, MCP gateways and large-scale distributed infrastructure, and year-end AI capability reports:
+
+- **[Our AI agents broke our rules 83% of the time. This is the reason why.](https://portal.spotify.com/blog/agents-broke-our-rules)** *(Token by Token #36 · Spotlight · Dear Architects #321)* & **[Testing for coding agents](https://addyo.substack.com/p/testing-for-coding-agents)** — Addy Osmani *(Addy Osmani)*
+  > Spotify finds that in half-migrated codebases agents trust surrounding legacy code over written rules, paired with Addy Osmani on why stronger automated tests expand how much work you can safely hand to coding agents.
+- **[Orchestrating agents has a limit](https://newsletter.getdx.com/p/orchestrating-agents-has-a-limit)** — Eirini Kalliamvakou & Scott Carey *(Editor's Radar)* & **[The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)** *(Dear Architects #321)*
+  > DX explores why human review attention caps effective concurrent agent orchestration around a small handful of agents, paired with preventing faster AI-assisted coding from simply piling up at code review and release evidence.
+- **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)** — Maarten Grootendorst *(Editor's Radar)* & **[Software factories: where we are today](https://alexkoenig.online/blog/software-factories-today/)** *(Token by Token #36)*
+  > Comparing Pi, OpenCode, Hermes, and OpenClaw to show how harnesses reshape the same LLM's behavior and tool access, alongside why weak checks and slow platforms let software factories bury teams in PRs (plus **[Hugging Face's harness leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard)** in *Burkov AI #356*).
+- **[Building AI agents with Angie Jones](https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones)** *(The Pragmatic Engineer)* & **[What We Learned Building PayPal's MCP Gateway](https://developer.paypal.com/community/blog/PayPal_MCP_Gateway/)** *(Token by Token #36)*
+  > Angie Jones on why roughly 95% AI adoption barely moved shipping speed at Block and how to build, test, and secure agents, paired with PayPal scaling one governed MCP gateway to nearly 200 servers, 3,318 tools, and 3.6M+ calls in the past month.
+- **[How Netflix Sees Inside GenAI Requests](https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a)** *(Dear Architects #321)* & **[Inference in Netflix’s Model Serving: From Classical ML to LLMs](https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1)** *(Token by Token #36)*
+  > Netflix on inspecting full model/tool payloads beyond latency and status codes and shipping unified ML/LLM inference workflows (alongside **[Engineering AI Discover](https://netflixtechblog.com/engineering-ai-discover-e244944cdc38)** in *Burkov AI #356*).
+- **[Tuning evaluation metrics to your agent's domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/)** *(Token by Token #36)* & **[AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)** — METR *(Editor's Radar)*
+  > Why domain-specific evals serve as the real spec for agent optimization loops, paired with METR's Q4 2026 capability evaluation update on public models relevant to AI R&D acceleration.
+- **[Database Mirroring: How Stripe tests database changes with production traffic](https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic)** *(Dear Architects #321 · Spotlight)* & **[Scaling Workload Authentication at Uber](https://www.uber.com/us/en/blog/scaling-workload-authentication/)** *(Dear Architects #321)*
+  > How Stripe protects 99.999% API availability across 2,000+ MongoDB DocDB shards by mirroring production traffic, paired with Uber scaling workload authentication across 7,500+ microservices and 7,500 storage instances.
+- **[The Pulse: Why did Outlook Email go down for 24 hours?](https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go)** *(The Pragmatic Engineer)* & **[Open models had a moment this year: Here’s what you need to know about them.](https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/)** — Ars Technica *(Burkov AI #356)*
+  > Microsoft's and IBM HashiCorp's major outages alongside the open-model lobbying fight, paired with Ars Technica's year-in-review on open models (plus **[Stanford's AI100 2026 Report](https://ai100.stanford.edu/reports/2026-report)** and **[Databricks Enterprise AI Index](https://developers.databricks.com/ai-index)** in *Burkov AI #356*).
+- **[Owning the story and outsourcing visuals to AI](https://martinfowler.com/articles/never-send-slides/owning-the-story.html)** — Sumeet Gayathri Moghe *(Martin Fowler)* & **[Human Need: Mastery](https://newsletter.kentbeck.com/p/human-need-mastery)** — Kent Beck *(Kent Beck)*
+  > Crafting narrative-driven decks while letting AI handle visuals, paired with Kent Beck's latest essay in his *Human Need* series.
+- **[Mitra-v2: Scaling synthetic pretraining for tabular foundation models](https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models)** — Amazon Science *(Burkov AI #356)* & **[Chemical clue leads custom AI model to new family of superconductors](https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors)** — Cornell *(Burkov AI #356)*
+  > Scaling synthetic pretraining for tabular foundation models and AI-assisted superconductor discovery (alongside **[The world’s hardest math class has a brutal new problem—and AI can’t solve it](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=nwfPwU)** and **[Knowledge Graphs: Semantic Graphs and Property Graphs (2026)](https://www.chapterpal.com/book/63d26fa1-7368-47b5-a33b-277df0d30569/knowledge-graphs-semantic-graphs-and-property-graphs)** in *Burkov AI #356*).
+
+---
+
 # News Digest — Edition 2026.12.13
 
 

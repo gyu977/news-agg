@@ -5,8 +5,16 @@
   "official_site": "https://www.tokenbytoken.ai/",
   "archive_url": "https://www.tokenbytoken.ai/",
   "parsed_issues": {
-    "count": 35,
+    "count": 36,
     "issues": [
+      {
+        "id": "36",
+        "date": "2026-12-17",
+        "date_str": "17 December 2026",
+        "title": "Why your AI agents break your rules - #36 token by token",
+        "url": "https://preview.mailerlite.io/preview/2096144/emails/207112544817514283",
+        "quotes": []
+      },
       {
         "id": "35",
         "date": "2026-12-09",
@@ -288,8 +296,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "35",
-    "last_parsed_date": "2026-12-09"
+    "last_parsed_issue": "36",
+    "last_parsed_date": "2026-12-17"
   },
   "default_header": "### Luca Mezzalira's Token by Token",
   "short_name": "Token by Token",

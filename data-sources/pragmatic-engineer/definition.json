@@ -5,8 +5,24 @@
   "official_site": "https://newsletter.pragmaticengineer.com/",
   "archive_url": "https://newsletter.pragmaticengineer.com/archive",
   "parsed_issues": {
-    "count": 69,
+    "count": 71,
     "issues": [
+      {
+        "id": "pe-2026-12-e5556e",
+        "date": "2026-12-17",
+        "date_str": "17 December 2026",
+        "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+        "quotes": []
+      },
+      {
+        "id": "pe-2026-12-536cad",
+        "date": "2026-12-16",
+        "date_str": "16 December 2026",
+        "title": "Building AI agents with Angie Jones",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+        "quotes": []
+      },
       {
         "id": "pe-2026-12-2ec4fe",
         "date": "2026-12-15",
@@ -560,8 +576,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "pe-2026-12-2ec4fe",
-    "last_parsed_date": "2026-12-15"
+    "last_parsed_issue": "pe-2026-12-e5556e",
+    "last_parsed_date": "2026-12-17"
   },
   "default_header": "### Gergely Orosz's The Pragmatic Engineer",
   "short_name": "Pragmatic Eng.",

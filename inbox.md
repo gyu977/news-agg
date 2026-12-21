@@ -19,6 +19,13 @@ Supported formats:
 
 ## ✅ Processed Articles
 
+### Processed on 2026-12-21 14:16:
+- **Addy Osmani** - [Testing for coding agents](https://addyo.substack.com/p/testing-for-coding-agents) *(Tracked in Addy Osmani)*
+- **Eirini Kalliamvakou & Scott Carey (DX)** - [Orchestrating agents has a limit](https://newsletter.getdx.com/p/orchestrating-agents-has-a-limit)
+- **Maarten Grootendorst** - [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
+- **METR** - [AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)
+
+
 ### Processed on 2026-12-15 23:17:
 - **Michael Lopp** - [A Day in the Life of a Senior Leader: Navigating Time, People, and Purpose](https://learning.oreilly.com/library/view/a-day-in/9781098162924/)
 - **Kent Beck, Cornelia Davis, Adam Zimman et al. (IT Revolution)** - [Raising Seniors: Rethinking How We Grow Engineers in the Age of AI](https://reader.itrevolution.com/download/raising-seniors)

@@ -1,5 +1,27 @@
 [
   {
+    "id": "kb-2026-12-eb9634",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-12-17",
+    "date_str": "17 December 2026",
+    "title": "Human Need: Mastery",
+    "link": "https://newsletter.kentbeck.com/p/human-need-mastery",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "human-need-mastery"
+    }
+  },
+  {
     "id": "kb-2026-12-356a0e",
     "newsletter": "Kent Beck",
     "issue_number": null,

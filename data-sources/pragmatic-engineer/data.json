@@ -1,5 +1,53 @@
 [
   {
+    "id": "pe-2026-12-e5556e",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-17",
+    "date_str": "17 December 2026",
+    "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+    "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+    "author": "Gergely Orosz",
+    "description": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+    "category": "Tech Industry, Jobs & Careers",
+    "is_spotlight": false,
+    "type": "pulse",
+    "hide": false,
+    "user_overrides": [
+      "author"
+    ],
+    "metadata": {
+      "audience": "only_paid",
+      "slug": "the-pulse-why-did-outlook-email-go"
+    }
+  },
+  {
+    "id": "pe-2026-12-536cad",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-16",
+    "date_str": "16 December 2026",
+    "title": "Building AI agents with Angie Jones",
+    "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+    "author": "Gergely Orosz & Angie Jones",
+    "description": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "video",
+    "hide": false,
+    "user_overrides": [
+      "author"
+    ],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "building-ai-agents-with-angie-jones"
+    }
+  },
+  {
     "id": "pe-2026-12-2ec4fe",
     "newsletter": "The Pragmatic Engineer",
     "issue_number": null,

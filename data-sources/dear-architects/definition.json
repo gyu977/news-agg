@@ -5,8 +5,21 @@
   "official_site": "https://deararchitects.xyz/",
   "archive_url": "https://www.deararchitects.xyz/archive",
   "parsed_issues": {
-    "count": 102,
+    "count": 103,
     "issues": [
+      {
+        "id": "321",
+        "date": "2026-12-19",
+        "date_str": "19 December 2026",
+        "title": "How Netflix tracks GenAI requests - #321 Dear Architects",
+        "url": "https://preview.mailerlite.io/preview/1235400/emails/207300930055440060",
+        "quotes": [
+          {
+            "text": "The code is like a joke. If it needs comment, it's no good.",
+            "author": "Russ Olsen"
+          }
+        ]
+      },
       {
         "id": "320",
         "date": "2026-12-12",
@@ -1314,8 +1327,8 @@
         ]
       }
     ],
-    "last_parsed_issue": "320",
-    "last_parsed_date": "2026-12-12"
+    "last_parsed_issue": "321",
+    "last_parsed_date": "2026-12-19"
   },
   "default_header": "### Luca Mezzalira's Dear Architects",
   "short_name": "Dear Architects",

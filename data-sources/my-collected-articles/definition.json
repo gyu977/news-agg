@@ -9,7 +9,7 @@
     "issues": [
       {
         "id": "collected-december-2026",
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "date_str": "December 2026",
         "title": "Collected articles — December 2026",
         "url": "",
@@ -65,7 +65,7 @@
       }
     ],
     "last_parsed_issue": "collected-december-2026",
-    "last_parsed_date": "2026-12-15"
+    "last_parsed_date": "2026-12-16"
   },
   "default_header": "### Editor's Radar",
   "short_name": "Editor's Radar",

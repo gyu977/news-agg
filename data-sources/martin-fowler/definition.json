@@ -9,8 +9,8 @@
     "issues": [
       {
         "id": "2026-12",
-        "date": "2026-12-15",
-        "date_str": "15 December 2026",
+        "date": "2026-12-17",
+        "date_str": "17 December 2026",
         "title": "December 2026 Essays",
         "url": "https://martinfowler.com/articles.html",
         "quotes": []
@@ -65,7 +65,7 @@
       }
     ],
     "last_parsed_issue": "2026-12",
-    "last_parsed_date": "2026-12-15"
+    "last_parsed_date": "2026-12-17"
   },
   "default_header": "Martin Fowler",
   "short_name": "Martin Fowler",
