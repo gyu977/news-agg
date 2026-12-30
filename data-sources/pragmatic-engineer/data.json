@@ -1,5 +1,52 @@
 [
   {
+    "id": "pe-2026-12-f825cd",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-23",
+    "date_str": "23 December 2026",
+    "title": "The Pragmatic Engineer in 2026",
+    "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+    "author": "Gergely Orosz",
+    "description": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+    "category": "Tech Industry, Jobs & Careers",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "category"
+    ],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "the-pragmatic-engineer-in-2026"
+    }
+  },
+  {
+    "id": "pe-2026-12-06640b",
+    "newsletter": "The Pragmatic Engineer",
+    "issue_number": null,
+    "issue_title": "The Pragmatic Engineer",
+    "issue_link": "https://newsletter.pragmaticengineer.com/archive",
+    "date": "2026-12-22",
+    "date_str": "22 December 2026",
+    "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+    "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+    "author": null,
+    "description": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "essay-challenge-part-2"
+    }
+  },
+  {
     "id": "pe-2026-12-e5556e",
     "newsletter": "The Pragmatic Engineer",
     "issue_number": null,

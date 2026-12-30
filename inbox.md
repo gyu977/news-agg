@@ -19,6 +19,11 @@ Supported formats:
 
 ## ✅ Processed Articles
 
+### Processed on 2026-12-30 11:48:
+- **Matt "Kelly" Williams (Making Software Greener)** - [Assumptions Have a Shelf Life](https://makingsoftwaregreener.com/2026/12/28/assumptions-have-a-shelf-life/)
+- **Brian Goetz** - [Evolving the Java Language: An Inside Perspective](https://inside.java/2026/11/23/evolving-java-language/)
+- **Dev.java (Oracle)** - [Deep Dive into ZGC's Architecture](https://dev.java/learn/jvm/tool/garbage-collection/zgc-deepdive/)
+
 ### Processed on 2026-12-21 14:16:
 - **Addy Osmani** - [Testing for coding agents](https://addyo.substack.com/p/testing-for-coding-agents) *(Tracked in Addy Osmani)*
 - **Eirini Kalliamvakou & Scott Carey (DX)** - [Orchestrating agents has a limit](https://newsletter.getdx.com/p/orchestrating-agents-has-a-limit)

@@ -1,3 +1,44 @@
+# News Digest — Edition 2026.12.30
+
+
+### 🌟 Access the Dashboard
+* **[Open Live Web Dashboard](https://gyu977.github.io/news-agg/)**
+
+---
+
+### 🎣 What's New: Fresh weekly catch
+
+We refreshed our sources for the December 30 edition—including *Dear Architects #322*, *Token by Token #37*, *InfoQ Architecture #113*, *Andriy Burkov AI #357*, *The Pragmatic Engineer*, *Kent Beck*, *InfoQ Java*, *Simon Willison's Weblog*, *Martin Fowler*, and *Editor's Radar*—and pulled together grounded reads on decentralizing architecture and sociotechnical scalability in the agentic era, agentic software factories and eval debugging, context engineering and multi-agent sandboxes, Java language evolution and ZGC internals, and 2026 retrospectives:
+
+- **[Decentralising Software Architecture in the Age of Agents with Andrew Harmel-Law](https://youtu.be/8UkfLk5uBvE)** *(Dear Architects #322 · Spotlight)* & **[You've Generated Your MVP Using AI. What Does That Mean for Your Software Architecture?](https://www.infoq.com/articles/ai-generated-mvp/)** *(InfoQ Architecture #113 · Spotlight)*
+  > Exploring how architecture decentralizes when teams and agents move faster than central architecture boards, paired with InfoQ's featured retrospective on why AI-generated "black box" MVPs shift rather than eliminate architectural responsibility.
+- **[InfoQ Software Architecture and Design Trends Report - 2026](https://www.infoq.com/articles/architecture-trends-2026/)** *(Dear Architects #322)* & **[System Design in AI Native: Evolving Architectures, Avoiding Drift and Iterating](https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating)** *(Dear Architects #322)*
+  > InfoQ's year-end view of Architecture and Design trends, paired with Mandeep Singh on keeping iterative system design from drifting in AI-native teams (alongside **[The Legacy of A Pattern Language](https://www.aipatterns.io/blog/the-legacy-of-a-pattern-language)** in *Dear Architects #322*).
+- **[How GitLab reduced code-per-agentic-flow ratio by 45%](https://about.gitlab.com/blog/how-gitlab-reduced-code-per-agentic-flow-ratio/)** *(Token by Token #37 · Spotlight)* & **[Architecture for Agentic Software Factories](https://galaxi.tech/blog/architecture-for-agentic-software-factories)** *(Token by Token #37)*
+  > How GitLab Duo's declarative Flow Registry cut the code-per-agentic-flow ratio by 45%, paired with a start-to-finish walkthrough of a model-driven software factory (alongside **[The New Science of Managing Agents](https://agent-sciences.org/blog/ams/)** in *Token by Token #37*).
+- **[Your Evals Are Lying to You](https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/)** *(Token by Token #37)* & **[Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)** — Hugging Face *(Burkov AI #357)*
+  > Debugging predictable failure modes in out-of-the-box LLM judges, paired with Hugging Face's guide to building, training, and evaluating multi-agent systems (plus **[Train your own decision model](https://www.comet.com/site/blog/train-a-decision-model)** in *Burkov AI #357*).
+- **[Beyond Prompting: Context Engineering and Memory Management for AI Systems at Scale](https://www.infoq.com/presentations/context-engineering-data/)** — Adi Polak *(InfoQ Architecture #113)* & **[Self-Compacting Language Model Agents](https://www.chapterpal.com/s/7gvclgqe/self-compacting-language-model-agents)** — Apple *(Burkov AI #357)*
+  > Using Apache Kafka and Flink for stateful context engineering, memory tiering, and MCP orchestration, paired with Apple's self-compacting agents (alongside InfoQ's *"Retrospective of 2026"* pick **[QCon London 2026: Morgan Stanley Rethinks Its API Program for the MCP Era](https://www.infoq.com/news/2026/03/morgan-stanley-apis-mcp-calm/)** — Jim Gough & Andreea Niculcea, Mar 2026, in *InfoQ Architecture #113*).
+- **[Run multi-node inference workloads using Ray LLM Deep Learning Containers](https://aws.amazon.com/blogs/machine-learning/run-multi-node-inference-workloads-using-ray-llm-deep-learning-containers/)** — AWS *(Burkov AI #357)* & **[Run Pydantic AI coding agents in E2B sandboxes](https://pydantic.dev/articles/pydantic-ai-e2b-sandboxes)** — Pydantic *(Burkov AI #357)*
+  > Scaling multi-node LLM inference with Ray on AWS and isolating Pydantic AI coding agents inside E2B sandboxes.
+- **[Code Migrations as Infrastructure: How Wix Handles Code Migrations at Scale - Dana Avital](https://youtu.be/TM4qFE3C4Bk)** *(Dear Architects #322)* & **[The Hidden Risks of Automation and AI](https://www.infoq.com/presentations/automation-incidents-ai/)** — J. Paul Reed *(InfoQ Architecture #113)*
+  > Applying automated code migrations safely across hundreds of Wix codebases, paired with J. Paul Reed on the ironies of automation and why AI-fueled incidents can degrade operator skills and double recovery times.
+- **[How to Do Sociotechnical Design Using Domain-Driven Design and Change Smuggling](https://www.infoq.com/news/2025/11/sociotechnical-design-DDD/)** — Xin Yao *(InfoQ Architecture #113)* & **[The Technology Adoption Curve, Twenty Years On](https://www.infoq.com/articles/adoption-curve-twenty/)** *(InfoQ Architecture #113)*
+  > InfoQ's *"Retrospective of 2026"* picks: Xin Yao on using DDD and small safe-to-fail "change smuggling" probes for sociotechnical change (Nov 2025), alongside InfoQ's 20th-anniversary revisit of the technology adoption curve.
+- **[Assumptions Have a Shelf Life](https://makingsoftwaregreener.com/2026/12/28/assumptions-have-a-shelf-life/)** — Matt "Kelly" Williams *(Editor's Radar)* & **[Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)** — Simon Willison *(Simon Willison's Weblog)*
+  > A real-world case study framing computational, cognitive, and organizational scalability as software outgrows its original assumptions, paired with Simon Willison's retrospective on shipping 25 daily Datasette videos and ten December plugin launches.
+- **[The Pragmatic Engineer in 2026](https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026)** *(The Pragmatic Engineer)* & **[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)** — Simon Willison *(Simon Willison's Weblog)*
+  > Gergely Orosz's year-end retrospective (alongside **[The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)](https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2)**), paired with Simon Willison on Claude 5.6 Sonnet and Opus.
+- **[Human Need: Significance](https://newsletter.kentbeck.com/p/human-need-significance)** — Kent Beck *(Kent Beck)* & **[Fragments: December 21](https://martinfowler.com/fragments/2026-12-21.html)** — Martin Fowler *(Martin Fowler)*
+  > Kent Beck's latest *Human Need* essay (alongside his video recap **[Genie Session Recap: Using Google’s Antigravity to Search for Beauty](https://newsletter.kentbeck.com/p/genie-session-recap-using-googles)**), paired with Martin Fowler's December 21 fragments.
+- **[Evolving the Java Language: An Inside Perspective](https://inside.java/2026/11/23/evolving-java-language/)** — Brian Goetz *(Editor's Radar)* & **[Deep Dive into ZGC's Architecture](https://dev.java/learn/jvm/tool/garbage-collection/zgc-deepdive/)** — Dev.java *(Editor's Radar)*
+  > Brian Goetz's JavaOne 2026 keynote on the problem-first tradeoffs behind Java language evolution, paired with Dev.java's JDK 27 ZGC architecture deep dive (colored pointers, load/store barriers, and sub-millisecond concurrent cycles).
+- **[Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage](https://www.infoq.com/news/2026/12/java-parquet-writer/)** — Olimpiu Pop *(InfoQ Java)* & **[What should students of machine learning still learn?](https://arxiv.org/abs/2612.28743v1)** *(Burkov AI #357)*
+  > Multi-threaded JVM Apache Parquet writing to local and S3 storage (alongside Michael Redlich's Dec 21 *[Java News Roundup](https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/)* covering TomEE 11, GlassFish 9.0, Jakarta Agentic AI 1.0 RC1, and jHive, plus his Dec 14 *[roundup](https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/)*), paired with rethinking ML education alongside **[The State of Tabular AI Report 2026](https://hello.probabl.ai/state-of-tabular-ai-report-2026)** and **[Theorem Proving in Lean 4](https://www.chapterpal.com/book/da4cb87d-d163-4cd2-8a31-03dbb8cf3739/theorem-proving-in-lean-4)** *(Burkov AI #357)*.
+
+---
+
 # News Digest — Edition 2026.12.21
 
 

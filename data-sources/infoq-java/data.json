@@ -1,5 +1,66 @@
 [
   {
+    "id": "java-2026-12-1b33d9",
+    "newsletter": "InfoQ Java",
+    "issue_number": null,
+    "issue_title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+    "issue_link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
+    "date": "2026-12-28",
+    "date_str": "28 December 2026",
+    "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+    "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
+    "author": "Michael Redlich",
+    "description": "This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and Eclipse Jersey 5.0; Quakus support for Bazel; and introducing jHive, a neural network and LLM project. By Michael Redlich",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "java-2026-12-f7967d",
+    "newsletter": "InfoQ Java",
+    "issue_number": null,
+    "issue_title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+    "issue_link": "https://www.infoq.com/news/2026/12/java-parquet-writer/",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+    "link": "https://www.infoq.com/news/2026/12/java-parquet-writer/",
+    "author": "Olimpiu Pop",
+    "description": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "java-2026-12-86ed7b",
+    "newsletter": "InfoQ Java",
+    "issue_number": null,
+    "issue_title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+    "issue_link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/",
+    "date": "2026-12-21",
+    "date_str": "21 December 2026",
+    "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+    "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/",
+    "author": "Michael Redlich",
+    "description": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse Store/Serializer; the second milestone release of JNoSQL 2.0; and the second release candidate of Hibernate Reactive 5.1. By Michael Redlich",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {}
+  },
+  {
     "id": "java-2026-12-44396a",
     "newsletter": "InfoQ Java",
     "issue_number": null,

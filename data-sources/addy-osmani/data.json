@@ -1,5 +1,26 @@
 [
   {
+    "id": "addy-2026-12-954fa2",
+    "newsletter": "Addy Osmani",
+    "issue_number": null,
+    "issue_title": "December 2026 Blog Essays",
+    "issue_link": "https://addyosmani.com/blog/",
+    "date": "2026-12-27",
+    "date_str": "27 December 2026",
+    "title": "How to hand Claude Code bigger work",
+    "link": "https://addyo.substack.com/p/how-to-hand-claude-code-bigger-work",
+    "author": "Addy Osmani",
+    "description": "12 tips for handing over whole problems and staying in control",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": true,
+    "user_overrides": [
+      "hide"
+    ],
+    "metadata": {}
+  },
+  {
     "id": "addy-2026-12-fea5c6",
     "newsletter": "Addy Osmani",
     "issue_number": null,

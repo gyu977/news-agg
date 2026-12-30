@@ -1,5 +1,59 @@
 [
   {
+    "id": "others-2026-12-70b804",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "December 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-12-30",
+    "date_str": "30 December 2026",
+    "title": "Deep Dive into ZGC's Architecture",
+    "link": "https://dev.java/learn/jvm/tool/garbage-collection/zgc-deepdive/",
+    "author": "Dev.java (Oracle)",
+    "description": "Official Dev.java deep dive into the Z Garbage Collector's architecture (updated for JDK 27), detailing how ZGC achieves sub-millisecond pause times via concurrent GC cycles, colored pointers, load and store barriers, and regionalized heap compaction.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "others-2026-12-27de03",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "December 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-12-28",
+    "date_str": "28 December 2026",
+    "title": "Assumptions Have a Shelf Life",
+    "link": "https://makingsoftwaregreener.com/2026/12/28/assumptions-have-a-shelf-life/",
+    "author": "Matt \"Kelly\" Williams (Making Software Greener)",
+    "description": "A real-world case study of an email-routing tool built for 10–20 patterns that grew through business success to 225+ rules across three continents—framing computational, cognitive, and organizational scalability and three generations of software thinking from first-match-wins rules to user-centered design.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
+    ],
+    "metadata": {}
+  },
+  {
     "id": "others-2026-12-a8611e",
     "newsletter": "Editor's Radar",
     "issue_number": null,
@@ -184,6 +238,33 @@
       "category",
       "date",
       "date_str"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "others-2026-11-5a68a8",
+    "newsletter": "Editor's Radar",
+    "issue_number": null,
+    "issue_title": "November 2026 Collected Articles",
+    "issue_link": "",
+    "date": "2026-11-23",
+    "date_str": "23 November 2026",
+    "title": "Evolving the Java Language: An Inside Perspective",
+    "link": "https://inside.java/2026/11/23/evolving-java-language/",
+    "author": "Brian Goetz",
+    "description": "Recorded at JavaOne 2026, Java Language Architect Brian Goetz walks through how features like lambdas, records, pattern matching, and virtual threads move from early ideas to production—and how problem definition, design constraints, and tradeoffs shape Java while preserving compatibility with existing code.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "video",
+    "hide": false,
+    "user_overrides": [
+      "author",
+      "title",
+      "description",
+      "category",
+      "date",
+      "date_str",
+      "type"
     ],
     "metadata": {}
   },

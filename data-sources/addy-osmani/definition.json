@@ -9,8 +9,8 @@
     "issues": [
       {
         "id": "addy-2026-12",
-        "date": "2026-12-20",
-        "date_str": "20 December 2026",
+        "date": "2026-12-27",
+        "date_str": "27 December 2026",
         "title": "December 2026 Blog Essays",
         "url": "https://addyosmani.com/blog/",
         "quotes": []
@@ -105,7 +105,7 @@
       }
     ],
     "last_parsed_issue": "addy-2026-12",
-    "last_parsed_date": "2026-12-20"
+    "last_parsed_date": "2026-12-27"
   },
   "default_header": "### Addy Osmani",
   "short_name": "Addy Osmani",

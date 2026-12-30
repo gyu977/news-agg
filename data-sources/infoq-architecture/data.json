@@ -1,5 +1,167 @@
 [
   {
+    "id": "infoq-113-4ac9e9",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 113,
+    "issue_title": "Issue #113: Retrospective of 2026",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "You've Generated Your MVP Using AI. What Does That Mean for Your Software Architecture?",
+    "link": "https://www.infoq.com/articles/ai-generated-mvp/",
+    "author": null,
+    "description": "AI can rapidly generate a minimum viable product (MVP), but using AI shifts the role and focus of software architecture rather than eliminating it. AI-generated code acts largely as a “black box”, making implicit architectural decisions that teams may not fully understand, control, or maintain over time—introducing risks around technical debt, sustainability, and integration with existing systems.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": true,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {
+      "theme": "Retrospective of 2026",
+      "section": "featured_article"
+    }
+  },
+  {
+    "id": "infoq-113-2a9095",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 113,
+    "issue_title": "Issue #113: Retrospective of 2026",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "The Technology Adoption Curve, Twenty Years On",
+    "link": "https://www.infoq.com/articles/adoption-curve-twenty/",
+    "author": null,
+    "description": "On June 8th, 2026, InfoQ celebrated its 20th anniversary, revisiting how the diffusion-of-innovation curve—innovators, early adopters, early majority, late majority, and laggards—guides its editorial coverage and trend reports.",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Retrospective of 2026",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-113-a122d8",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 113,
+    "issue_title": "Issue #113: Retrospective of 2026",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "How to Do Sociotechnical Design Using Domain-Driven Design and Change Smuggling",
+    "link": "https://www.infoq.com/news/2025/11/sociotechnical-design-DDD/",
+    "author": "Xin Yao",
+    "description": "At the OOP Conference, Xin Yao explained how Domain-Driven Design (DDD) can enhance sociotechnical design to navigate organizational dynamics and decision complexity, using change smuggling to launch small, safe-to-fail probes that nudge organizational change.",
+    "category": "Software Architecture & Distributed Systems",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {
+      "theme": "Retrospective of 2026",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-113-ef1cad",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 113,
+    "issue_title": "Issue #113: Retrospective of 2026",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "Working with Code Assistants: the Skeleton Architecture",
+    "link": "https://www.infoq.com/articles/skeleton-architecture/",
+    "author": null,
+    "description": "The Skeleton Architecture separates stable, human-defined skeleton components (interfaces, workflows, and guardrails) from AI-generated tissue implementing business logic—reducing context requirements while preserving security, observability, and performance.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {
+      "theme": "Retrospective of 2026",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-113-c1db00",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 113,
+    "issue_title": "Issue #113: Retrospective of 2026",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "QCon London 2026: Morgan Stanley Rethinks Its API Program for the MCP Era",
+    "link": "https://www.infoq.com/news/2026/03/morgan-stanley-apis-mcp-calm/",
+    "author": "Jim Gough & Andreea Niculcea",
+    "description": "At QCon London 2026, Jim Gough and Andreea Niculcea showed how Morgan Stanley began rethinking its five-year API program to make a large financial institution's API estate AI-agent-ready for the Model Context Protocol (MCP).",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Retrospective of 2026",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-113-64f588",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 113,
+    "issue_title": "Issue #113: Retrospective of 2026",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "Beyond Prompting: Context Engineering and Memory Management for AI Systems at Scale",
+    "link": "https://www.infoq.com/presentations/context-engineering-data/",
+    "author": "Adi Polak",
+    "description": "Adi Polak discusses the architecture required to move from stateless prompts to state-aware, context-rich AI agents—using Apache Kafka and Flink for real-time stream processing, dynamic memory tiering, and tool orchestration via MCP.",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "presentation",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "theme": "Retrospective of 2026",
+      "section": "news"
+    }
+  },
+  {
+    "id": "infoq-113-a81e59",
+    "newsletter": "InfoQ Architecture",
+    "issue_number": 113,
+    "issue_title": "Issue #113: Retrospective of 2026",
+    "issue_link": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+    "date": "2026-12-25",
+    "date_str": "25 December 2026",
+    "title": "The Hidden Risks of Automation and AI",
+    "link": "https://www.infoq.com/presentations/automation-incidents-ai/",
+    "author": "J. Paul Reed",
+    "description": "J. Paul Reed explores the ironies of automation—now amplified by AI—showing through real-world AI-fueled incidents why over-reliance can degrade operator skills, double recovery times, and demand stronger resilience.",
+    "category": "Cloud Infrastructure & System Reliability",
+    "is_spotlight": false,
+    "type": "presentation",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {
+      "theme": "Retrospective of 2026",
+      "section": "news"
+    }
+  },
+  {
     "id": "infoq-112-4d03a8",
     "newsletter": "InfoQ Architecture",
     "issue_number": 112,

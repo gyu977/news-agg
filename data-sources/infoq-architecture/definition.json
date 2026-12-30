@@ -5,8 +5,16 @@
   "official_site": "https://www.infoq.com/software-architects-newsletter/",
   "archive_url": "https://assets.infoq.com/newsletter/architect/en/template/architect_infoq_pastIssues_desktop.html",
   "parsed_issues": {
-    "count": 5,
+    "count": 6,
     "issues": [
+      {
+        "id": "113",
+        "date": "2026-12-25",
+        "date_str": "25 December 2026",
+        "title": "Issue #113: Retrospective of 2026",
+        "url": "https://assets.infoq.com/newsletter/architect/en/newsletter_sample/113Architects_NL_December-2026.html",
+        "quotes": []
+      },
       {
         "id": "112",
         "date": "2026-11-27",
@@ -48,8 +56,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "112",
-    "last_parsed_date": "2026-11-27"
+    "last_parsed_issue": "113",
+    "last_parsed_date": "2026-12-25"
   },
   "default_header": "The Software Architects' Newsletter",
   "short_name": "InfoQ Architecture",

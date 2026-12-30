@@ -1,5 +1,51 @@
 [
   {
+    "id": "kb-2026-12-4d5963",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-12-22",
+    "date_str": "22 December 2026",
+    "title": "Human Need: Significance",
+    "link": "https://newsletter.kentbeck.com/p/human-need-significance",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "Engineering Philosophy & Estimation",
+    "is_spotlight": false,
+    "type": "article",
+    "hide": false,
+    "user_overrides": [],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "human-need-significance"
+    }
+  },
+  {
+    "id": "kb-2026-12-91c832",
+    "newsletter": "Kent Beck",
+    "issue_number": null,
+    "issue_title": "Kent Beck",
+    "issue_link": "https://newsletter.kentbeck.com/archive",
+    "date": "2026-12-22",
+    "date_str": "22 December 2026",
+    "title": "Genie Session Recap: Using Google’s Antigravity to Search for Beauty",
+    "link": "https://newsletter.kentbeck.com/p/genie-session-recap-using-googles",
+    "author": "Kent Beck",
+    "description": "",
+    "category": "AI-Native & Agentic Software Engineering",
+    "is_spotlight": false,
+    "type": "video",
+    "hide": false,
+    "user_overrides": [
+      "category"
+    ],
+    "metadata": {
+      "audience": "everyone",
+      "slug": "genie-session-recap-using-googles"
+    }
+  },
+  {
     "id": "kb-2026-12-eb9634",
     "newsletter": "Kent Beck",
     "issue_number": null,

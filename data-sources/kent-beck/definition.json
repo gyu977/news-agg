@@ -5,8 +5,24 @@
   "official_site": "https://newsletter.kentbeck.com/",
   "archive_url": "https://newsletter.kentbeck.com/archive",
   "parsed_issues": {
-    "count": 12,
+    "count": 14,
     "issues": [
+      {
+        "id": "kb-2026-12-91c832",
+        "date": "2026-12-22",
+        "date_str": "22 December 2026",
+        "title": "Genie Session Recap: Using Google’s Antigravity to Search for Beauty",
+        "url": "https://newsletter.kentbeck.com/p/genie-session-recap-using-googles",
+        "quotes": []
+      },
+      {
+        "id": "kb-2026-12-4d5963",
+        "date": "2026-12-22",
+        "date_str": "22 December 2026",
+        "title": "Human Need: Significance",
+        "url": "https://newsletter.kentbeck.com/p/human-need-significance",
+        "quotes": []
+      },
       {
         "id": "kb-2026-12-eb9634",
         "date": "2026-12-17",
@@ -104,8 +120,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "kb-2026-12-eb9634",
-    "last_parsed_date": "2026-12-17"
+    "last_parsed_issue": "kb-2026-12-91c832",
+    "last_parsed_date": "2026-12-22"
   },
   "default_header": "### Kent Beck's Software Design: Tidy First?",
   "short_name": "Kent Beck",

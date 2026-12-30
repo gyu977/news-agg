@@ -5,8 +5,21 @@
   "official_site": "https://deararchitects.xyz/",
   "archive_url": "https://www.deararchitects.xyz/archive",
   "parsed_issues": {
-    "count": 103,
+    "count": 104,
     "issues": [
+      {
+        "id": "322",
+        "date": "2026-12-26",
+        "date_str": "26 December 2026",
+        "title": "Scaling code migrations like infrastructure - #322 Dear Architects",
+        "url": "https://preview.mailerlite.io/preview/1235400/emails/207927137088308931",
+        "quotes": [
+          {
+            "text": "AI won't replace humans, but humans who use AI will replace those who don't.",
+            "author": "Sam Altman"
+          }
+        ]
+      },
       {
         "id": "321",
         "date": "2026-12-19",
@@ -1327,8 +1340,8 @@
         ]
       }
     ],
-    "last_parsed_issue": "321",
-    "last_parsed_date": "2026-12-19"
+    "last_parsed_issue": "322",
+    "last_parsed_date": "2026-12-26"
   },
   "default_header": "### Luca Mezzalira's Dear Architects",
   "short_name": "Dear Architects",

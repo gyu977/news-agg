@@ -5,8 +5,24 @@
   "official_site": "https://newsletter.pragmaticengineer.com/",
   "archive_url": "https://newsletter.pragmaticengineer.com/archive",
   "parsed_issues": {
-    "count": 71,
+    "count": 73,
     "issues": [
+      {
+        "id": "pe-2026-12-f825cd",
+        "date": "2026-12-23",
+        "date_str": "23 December 2026",
+        "title": "The Pragmatic Engineer in 2026",
+        "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+        "quotes": []
+      },
+      {
+        "id": "pe-2026-12-06640b",
+        "date": "2026-12-22",
+        "date_str": "22 December 2026",
+        "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+        "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+        "quotes": []
+      },
       {
         "id": "pe-2026-12-e5556e",
         "date": "2026-12-17",
@@ -576,8 +592,8 @@
         "quotes": []
       }
     ],
-    "last_parsed_issue": "pe-2026-12-e5556e",
-    "last_parsed_date": "2026-12-17"
+    "last_parsed_issue": "pe-2026-12-f825cd",
+    "last_parsed_date": "2026-12-23"
   },
   "default_header": "### Gergely Orosz's The Pragmatic Engineer",
   "short_name": "Pragmatic Eng.",
